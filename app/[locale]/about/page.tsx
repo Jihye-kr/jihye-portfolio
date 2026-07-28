@@ -14,7 +14,7 @@ export default function AboutPage() {
     <div>
       <Nav active="info" showResume />
 
-      <div className="grid items-end gap-14 border-b border-divider px-20 pb-10 pt-16 md:grid-cols-12">
+      <div className="grid items-end gap-14 border-b border-divider px-5 sm:px-8 md:px-20 pb-10 pt-16 md:grid-cols-12">
         <div className="flex flex-col gap-5 md:col-span-7">
           <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent-600">{t("kicker")}</div>
           <h1 className="font-heading text-[52px] font-semibold leading-[1.1]">
@@ -32,7 +32,7 @@ export default function AboutPage() {
         </div>
       </div>
 
-      <div className="mt-6 grid gap-6 border-t border-divider px-20 pt-16 md:grid-cols-12">
+      <div className="mt-6 grid gap-6 border-t border-divider px-5 sm:px-8 md:px-20 pt-16 md:grid-cols-12">
         <div className="md:col-span-3">
           <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent-600">01</div>
           <h2 className="mt-1.5 font-heading text-[30px] font-semibold">{t("section01")}</h2>
@@ -55,7 +55,7 @@ export default function AboutPage() {
         </div>
       </div>
 
-      <div className="grid gap-6 px-20 pt-16 md:grid-cols-12">
+      <div className="grid gap-6 px-5 sm:px-8 md:px-20 pt-16 md:grid-cols-12">
         <div className="md:col-span-3">
           <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent-600">02</div>
           <h2 className="mt-1.5 font-heading text-[30px] font-semibold">{t("section02")}</h2>
@@ -78,7 +78,7 @@ export default function AboutPage() {
         </div>
       </div>
 
-      <div className="grid gap-6 px-20 pb-[72px] pt-16 md:grid-cols-12">
+      <div className="grid gap-6 px-5 sm:px-8 md:px-20 pb-[72px] pt-16 md:grid-cols-12">
         <div className="md:col-span-3">
           <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent-600">03</div>
           <h2 className="mt-1.5 font-heading text-[30px] font-semibold">{t("section03")}</h2>

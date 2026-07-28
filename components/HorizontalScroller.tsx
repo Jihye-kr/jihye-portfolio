@@ -34,7 +34,7 @@ export function HorizontalScroller({ screens, locale }: { screens: ScrollerScree
       onPointerMove={onPointerMove}
       onPointerUp={onPointerUp}
       onPointerLeave={onPointerUp}
-      className="flex cursor-grab gap-5 overflow-x-auto px-20 pb-2 [scroll-snap-type:x_mandatory] active:cursor-grabbing"
+      className="flex cursor-grab gap-5 overflow-x-auto px-5 sm:px-8 md:px-20 pb-2 [scroll-snap-type:x_mandatory] active:cursor-grabbing"
     >
       {screens.map((screen) => (
         <div key={screen.image} className="relative h-[440px] w-[340px] flex-none [scroll-snap-align:start]">

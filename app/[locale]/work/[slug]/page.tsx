@@ -34,7 +34,7 @@ export default async function ProjectDetailPage({
       <Nav active="work" showResume />
       <BreadcrumbBar projectName={project.name} />
 
-      <div className="grid items-end gap-6 px-20 pb-9 pt-16 md:grid-cols-12">
+      <div className="grid items-end gap-6 px-5 sm:px-8 md:px-20 pb-9 pt-16 md:grid-cols-12">
         <div className="flex flex-col gap-4 md:col-span-8">
           <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent-600">{project.kicker[locale]}</div>
           <h1 className="font-heading text-[60px] font-semibold leading-[1.04] tracking-[-0.012em]">{project.name}</h1>
@@ -54,15 +54,15 @@ export default async function ProjectDetailPage({
         </div>
       </div>
 
-      <div className="px-20">
+      <div className="px-5 sm:px-8 md:px-20">
         <SpecSheet fields={project.specSheet} locale={locale} />
       </div>
 
-      <div className="px-20 pt-7">
+      <div className="px-5 sm:px-8 md:px-20 pt-7">
         <ImageSlot src={project.heroImage} alt={project.name} className="h-[480px] md:h-[520px]" />
       </div>
 
-      <div className="mt-16 grid gap-6 border-t border-divider px-20 pt-16 md:grid-cols-12">
+      <div className="mt-16 grid gap-6 border-t border-divider px-5 sm:px-8 md:px-20 pt-16 md:grid-cols-12">
         <div className="md:col-span-3">
           <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent-600">01</div>
           <h2 className="mt-1.5 font-heading text-[30px] font-semibold">{t("sectionProblem")}</h2>
@@ -84,7 +84,7 @@ export default async function ProjectDetailPage({
         </div>
       </div>
 
-      <div className="grid gap-6 px-20 pt-16 md:grid-cols-12">
+      <div className="grid gap-6 px-5 sm:px-8 md:px-20 pt-16 md:grid-cols-12">
         <div className="md:col-span-3">
           <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent-600">02</div>
           <h2 className="mt-1.5 font-heading text-[30px] font-semibold">{t("sectionWhatIDid")}</h2>
@@ -102,7 +102,7 @@ export default async function ProjectDetailPage({
         </div>
       </div>
 
-      <div className="grid gap-6 px-20 pt-16 md:grid-cols-12">
+      <div className="grid gap-6 px-5 sm:px-8 md:px-20 pt-16 md:grid-cols-12">
         <div className="md:col-span-3">
           <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent-600">03</div>
           <h2 className="mt-1.5 font-heading text-[30px] font-semibold">{t("sectionResults")}</h2>
@@ -123,7 +123,7 @@ export default async function ProjectDetailPage({
       </div>
 
       <div className="mt-[72px] border-t border-divider pt-14">
-        <div className="flex items-baseline justify-between px-20 pb-5">
+        <div className="flex flex-col gap-2 px-5 pb-5 sm:px-8 sm:flex-row sm:items-baseline sm:justify-between md:px-20">
           <div>
             <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent-600">04</div>
             <h2 className="mt-1.5 font-heading text-[30px] font-semibold">{t("sectionAllScreens")}</h2>
@@ -133,12 +133,15 @@ export default async function ProjectDetailPage({
         <HorizontalScroller screens={project.scrollerScreens} locale={locale} />
       </div>
 
-      <div className="mt-16 grid grid-cols-2 border-t border-divider">
-        <Link href={`/work/${prev.slug}`} className="border-r border-divider px-20 py-8 hover:bg-accent-100">
+      <div className="mt-16 grid grid-cols-1 border-t border-divider sm:grid-cols-2">
+        <Link
+          href={`/work/${prev.slug}`}
+          className="border-b border-divider px-5 py-8 hover:bg-accent-100 sm:border-b-0 sm:border-r sm:px-8 md:px-20"
+        >
           <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent-600">{t("prev")}</div>
           <div className="mt-2 font-heading text-[26px] font-semibold">{prev.name}</div>
         </Link>
-        <Link href={`/work/${next.slug}`} className="px-20 py-8 text-right hover:bg-accent-100">
+        <Link href={`/work/${next.slug}`} className="px-5 py-8 text-right hover:bg-accent-100 sm:px-8 md:px-20">
           <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent-600">{t("next")}</div>
           <div className="mt-2 font-heading text-[26px] font-semibold">{next.name}</div>
         </Link>

@@ -30,7 +30,7 @@ export function Nav({
   const t = useTranslations("Nav");
 
   return (
-    <nav className="flex h-[72px] items-center gap-8 border-b border-divider px-20">
+    <nav className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-divider px-5 py-3 sm:px-8 md:h-[72px] md:gap-8 md:px-20 md:py-0">
       <Link href="/" className="font-heading text-[21px]">
         ./
       </Link>
@@ -42,14 +42,20 @@ export function Nav({
           </span>
         ))}
       </div>
-      {showClock && <SeoulClock />}
-      {showLocaleToggle && <LocaleToggle />}
-      {showThemeToggle && <ThemeToggle />}
-      {showResume && (
-        <Button href="/resume.pdf" download className="text-[14.5px]">
-          {t("resume")}
-        </Button>
-      )}
+      <div className="flex items-center gap-3">
+        {showClock && (
+          <span className="hidden sm:inline-flex">
+            <SeoulClock />
+          </span>
+        )}
+        {showLocaleToggle && <LocaleToggle />}
+        {showThemeToggle && <ThemeToggle />}
+        {showResume && (
+          <Button href="/resume.pdf" download className="px-3 py-2 text-[13px] sm:px-5 sm:py-2.5 sm:text-[14.5px]">
+            {t("resume")}
+          </Button>
+        )}
+      </div>
     </nav>
   );
 }

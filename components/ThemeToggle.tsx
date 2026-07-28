@@ -2,16 +2,22 @@
 
 import { useTranslations } from "next-intl";
 import { useTheme } from "next-themes";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 export function ThemeToggle() {
   const { resolvedTheme, setTheme } = useTheme();
   const t = useTranslations("Nav");
   const [blowing, setBlowing] = useState(false);
+  const [mounted, setMounted] = useState(false);
 
-  // next-themes reports `resolvedTheme` as undefined until after mount, which
-  // doubles as our hydration-safe placeholder gate (no extra mounted state needed).
-  if (!resolvedTheme) return <span className="block h-8 w-8" />;
+  // next-themes resolves the theme synchronously on the client (via its
+  // injected script) before React hydrates, so `resolvedTheme` is already
+  // truthy on the client's first render while the server always renders
+  // undefined — checking `resolvedTheme` alone causes a hydration mismatch.
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- mount gate, not a data sync
+  useEffect(() => setMounted(true), []);
+
+  if (!mounted) return <span className="block h-8 w-8" />;
 
   const isDark = resolvedTheme === "dark";
   const flameOn = isDark && !blowing;
