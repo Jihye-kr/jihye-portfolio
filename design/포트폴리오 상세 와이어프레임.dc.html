@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet><meta name="design_doc_mode" content="canvas"><link rel="stylesheet" href="_ds/industry-9567daa3-67e3-4ac2-b359-2a24bf1f6f10/styles.css"><script src="_ds/industry-9567daa3-67e3-4ac2-b359-2a24bf1f6f10/_ds_bundle.js"></script><style>:root{
+--color-bg:#f2f1ee;--color-surface:#e8e7e3;--color-text:#141414;
+--color-accent:#141414;--color-accent-2:#6f6d68;
+--color-divider:rgba(20,20,20,.14);
+--color-accent-100:#f5f4f1;--color-accent-200:#e8e7e3;--color-accent-300:#cfcdc7;
+--color-accent-400:#a8a6a0;--color-accent-500:#7d7b76;--color-accent-600:#5a5854;
+--color-accent-700:#3d3c39;--color-accent-800:#262523;--color-accent-900:#141414;
+--color-accent-2-100:#f5f4f1;--color-accent-2-200:#e8e7e3;--color-accent-2-300:#cfcdc7;
+--color-accent-2-400:#a8a6a0;--color-accent-2-500:#7d7b76;--color-accent-2-600:#5a5854;
+--color-accent-2-700:#3d3c39;--color-accent-2-800:#262523;--color-accent-2-900:#141414;
+--color-neutral-100:#f5f4f1;--color-neutral-200:#e8e7e3;--color-neutral-300:#cfcdc7;
+--color-neutral-400:#a8a6a0;--color-neutral-500:#7d7b76;--color-neutral-600:#5a5854;
+--color-neutral-700:#3d3c39;--color-neutral-800:#262523;--color-neutral-900:#141414}
+body{margin:0;background:#dedcd7}
+.wf{background:var(--color-bg);color:var(--color-text);font-family:var(--font-body)}
+.ph{padding:16px;background:repeating-linear-gradient(90deg,color-mix(in srgb,var(--color-accent) 22%,transparent) 0 1px,transparent 1px 10px);display:grid;place-items:center;font:400 12px/1.4 ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent);text-align:center}
+.ln{height:10px;background:color-mix(in srgb,var(--color-text) 10%,transparent)}
+.kick{font:400 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent-700)}
+.cal{position:absolute;z-index:5;width:22px;height:22px;display:grid;place-items:center;background:var(--color-accent-900);color:#fff;font:600 11px/1 var(--font-body);border-radius:50%}
+.spec{font:400 12.5px/1.7 ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 70%,transparent)}
+.spec b{color:var(--color-text);font-weight:600}
+.dv-turn{padding:44px 48px 36px;border-bottom:1px solid var(--color-divider);scroll-margin-top:16px;font-family:var(--font-body)}
+.dv-thd{display:flex;align-items:baseline;gap:10px;margin:0 0 24px}
+.dv-tid{font:600 11px ui-monospace,Menlo,monospace;padding:3px 8px;background:var(--color-text);color:#fff;text-decoration:none}
+.dv-tname{font-family:var(--font-heading);font-weight:600;font-size:20px}
+.dv-opts{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start}
+.dv-opt{display:flex;flex-direction:column;gap:12px;scroll-margin-top:16px}
+.dv-oid{font:600 11px ui-monospace,Menlo,monospace;padding:3px 8px;background:color-mix(in srgb,var(--color-text) 10%,transparent);color:var(--color-text);text-decoration:none}
+.dv-olabel{display:flex;align-items:baseline;gap:10px;font-size:14px;color:color-mix(in srgb,var(--color-text) 65%,transparent)}
+.dv-opt:target .dv-oid{background:var(--color-accent);color:#fff}
+a{color:var(--color-accent-700)}a:hover{color:var(--color-accent-900)}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:2px 28px;max-width:1440px;padding-top:6px}
+.legend div{display:flex;gap:9px;align-items:baseline}
+.legend span.n{flex:none;width:19px;height:19px;display:grid;place-items:center;background:var(--color-accent-900);color:#fff;font:600 10px/1 var(--font-body);border-radius:50%}
+</style></helmet>
+
+<section class="dv-turn" id="t5">
+<div class="dv-thd"><a class="dv-tid" href="#t5">5</a><span class="dv-tname">인터랙션 요소 2종 — 눈이 따라오는 이메일 복사 버튼 · 호버로 펼쳐지는 프로젝트 리스트 (실제 동작)</span></div>
+<div class="dv-opts">
+
+<div class="dv-opt" id="5a">
+<div class="dv-olabel"><a class="dv-oid" href="#5a">5a</a>Eye-Follow 이메일 복사 — 커서를 따라 눈동자가 움직이고, 클릭하면 복사</div>
+<div class="wf blueprint" style="width:620px;position:relative;border:1px solid var(--color-divider);padding:56px 48px;display:flex;flex-direction:column;gap:28px">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+  <div class="kick">Contact — 재미 요소</div>
+  <div style="font-family:var(--font-heading);font-weight:600;font-size:34px;line-height:1.15">눈이 커서를 따라옵니다.<br>누르면 이메일이 복사됩니다.</div>
+  <div class="btn btn-primary blueprint" onClick="{{ copyEmail }}" style="position:relative;align-self:flex-start;gap:16px;padding:16px 28px;font-size:19px;cursor:pointer" style-hover="background:var(--color-accent-600)" style-active="background:var(--color-accent-700)">
+    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <span style="display:flex;gap:8px">
+      <span style="width:26px;height:26px;border-radius:50%;background:var(--color-bg);display:grid;place-items:center"><span ref="{{ pupilL }}" style="width:10px;height:10px;border-radius:50%;background:var(--color-accent-900);transition:transform .08s linear"></span></span>
+      <span style="width:26px;height:26px;border-radius:50%;background:var(--color-bg);display:grid;place-items:center"><span ref="{{ pupilR }}" style="width:10px;height:10px;border-radius:50%;background:var(--color-accent-900);transition:transform .08s linear"></span></span>
+    </span>
+    {{ copyLabel }}
+  </div>
+  <div class="spec" style="font-size:12.5px">배치 — <a href="#4a">4a</a> 하단 CTA 밴드의 이메일 자리, 그리고 Contact 페이지 상단. 눈동자 이동 반경은 소켓 폭의 24%, 추적은 커서 거리 ÷14로 감쇠. 복사 후 1.6초간 "복사됨 ✓"으로 바뀝니다.</div>
+</div>
+</div>
+
+<div class="dv-opt" id="5b">
+<div class="dv-olabel"><a class="dv-oid" href="#5b">5b</a>Expand-on-Hover 프로젝트 리스트 — 행 위에 커서를 올리면 썸네일까지 펼쳐짐</div>
+<div class="wf blueprint" style="width:900px;position:relative;border:1px solid var(--color-divider);padding:44px 48px 48px">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+  <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:22px">
+    <div style="font-family:var(--font-heading);font-weight:600;font-size:30px">Selected work</div>
+    <div style="font:400 13px ui-monospace,Menlo,monospace;color:var(--color-accent-700)">(04)</div>
+  </div>
+  <div style="height:96px;overflow:hidden;border-top:1px solid var(--color-divider);transition:height .45s cubic-bezier(.2,.7,.2,1)" style-hover="height:300px;background:color-mix(in srgb,var(--color-accent) 6%,transparent)">
+    <div style="display:flex;align-items:center;gap:28px;height:96px;padding:0 8px">
+      <span style="font:400 12px ui-monospace,Menlo,monospace;color:var(--color-accent-700);width:32px">01</span>
+      <span style="font-family:var(--font-heading);font-weight:600;font-size:38px;line-height:1">전세보감</span>
+      <span style="font-size:15px;color:color-mix(in srgb,var(--color-text) 60%,transparent)">전세 사기 위험도 조회 · 팀 4인</span>
+      <span style="font:400 13px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent);margin-left:auto">'25 →</span>
+    </div>
+    <div style="display:flex;gap:16px;padding:0 8px 20px">
+      <div class="duotone ph" style="flex:2;height:180px;border:1px solid var(--color-divider)">대표 목업</div>
+      <div class="duotone ph" style="flex:1;height:180px;border:1px solid var(--color-divider)">서브 컷</div>
+      <div style="flex:1;display:flex;flex-direction:column;gap:8px;padding-top:2px"><div class="ln" style="height:9px"></div><div class="ln" style="height:9px"></div><div class="ln" style="height:9px;width:64%"></div><div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px"><span class="tag tag-outline">React</span><span class="tag tag-outline">TS</span></div></div>
+    </div>
+  </div>
+  <div style="height:96px;overflow:hidden;border-top:1px solid var(--color-divider);transition:height .45s cubic-bezier(.2,.7,.2,1)" style-hover="height:300px;background:color-mix(in srgb,var(--color-accent) 6%,transparent)">
+    <div style="display:flex;align-items:center;gap:28px;height:96px;padding:0 8px">
+      <span style="font:400 12px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 45%,transparent);width:32px">02</span>
+      <span style="font-family:var(--font-heading);font-weight:600;font-size:38px;line-height:1">프로젝트 B</span>
+      <span style="font-size:15px;color:color-mix(in srgb,var(--color-text) 60%,transparent)">개인 · Next.js</span>
+      <span style="font:400 13px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent);margin-left:auto">'25 →</span>
+    </div>
+    <div style="display:flex;gap:16px;padding:0 8px 20px">
+      <div class="duotone ph" style="flex:2;height:180px;border:1px solid var(--color-divider)">대표 목업</div>
+      <div class="duotone ph" style="flex:1;height:180px;border:1px solid var(--color-divider)">서브 컷</div>
+      <div style="flex:1;display:flex;flex-direction:column;gap:8px;padding-top:2px"><div class="ln" style="height:9px"></div><div class="ln" style="height:9px;width:70%"></div></div>
+    </div>
+  </div>
+  <div style="height:96px;overflow:hidden;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider);transition:height .45s cubic-bezier(.2,.7,.2,1)" style-hover="height:300px;background:color-mix(in srgb,var(--color-accent) 6%,transparent)">
+    <div style="display:flex;align-items:center;gap:28px;height:96px;padding:0 8px">
+      <span style="font:400 12px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 45%,transparent);width:32px">03</span>
+      <span style="font-family:var(--font-heading);font-weight:600;font-size:38px;line-height:1">프로젝트 C</span>
+      <span style="font-size:15px;color:color-mix(in srgb,var(--color-text) 60%,transparent)">개인 · Vanilla JS</span>
+      <span style="font:400 13px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent);margin-left:auto">'24 →</span>
+    </div>
+    <div style="display:flex;gap:16px;padding:0 8px 20px">
+      <div class="duotone ph" style="flex:2;height:180px;border:1px solid var(--color-divider)">대표 목업</div>
+      <div class="duotone ph" style="flex:1;height:180px;border:1px solid var(--color-divider)">서브 컷</div>
+      <div style="flex:1;display:flex;flex-direction:column;gap:8px;padding-top:2px"><div class="ln" style="height:9px"></div><div class="ln" style="height:9px;width:58%"></div></div>
+    </div>
+  </div>
+  <div class="spec" style="font-size:12.5px;margin-top:18px">배치 — <a href="#4a">4a</a>·<a href="#4b">4b</a>의 행 리스트를 이 동작으로 교체. 접힘 96px → 펼침 300px, 0.45s. 모바일에서는 호버가 없으므로 첫 행만 펼친 상태로 고정하고 나머지는 탭 시 아코디언.</div>
+</div>
+</div>
+
+</div>
+<p class="spec" style="margin-top:26px">Framer 컴포넌트는 그대로 임포트하지 않고 동작만 재현했습니다(Framer 런타임 의존). 실제 사이트를 Framer로 만들 경우 링크하신 두 컴포넌트를 그 자리에 그대로 넣으면 됩니다.</p>
+</section>
+
+<section class="dv-turn" id="t4">
+<div class="dv-thd"><a class="dv-tid" href="#t4">4</a><span class="dv-tname">Maelle 구조 적용 — 인라인 콤마 내비 · 대형 스테이트먼트 · 리스트형 Selected work (Industry 톤 유지)</span></div>
+<div class="dv-opts">
+
+<div class="dv-opt" id="4a">
+<div class="dv-olabel"><a class="dv-oid" href="#4a">4a</a>홈 — Maelle 리듬으로 재구성 (1440)</div>
+<div class="wf blueprint" style="width:1440px;position:relative;border:1px solid var(--color-divider)">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+
+<div class="nav" style="position:relative;gap:32px;padding:0 80px;height:72px;border-bottom:1px solid var(--color-divider)">
+  <span class="cal" style="left:-11px;top:25px">1</span>
+  <span class="nav-brand" style="font-size:21px">./</span>
+  <div style="display:flex;gap:5px;font-size:14.5px;margin-right:auto">
+    <span>Home,</span><span style="color:color-mix(in srgb,var(--color-text) 55%,transparent)">Work,</span><span style="color:color-mix(in srgb,var(--color-text) 55%,transparent)">Info,</span><span style="color:color-mix(in srgb,var(--color-text) 55%,transparent)">Contact</span>
+  </div>
+  <span style="font:400 12.5px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 60%,transparent)">Seoul, 14:20 KST</span>
+  <div style="display:flex;border:1px solid var(--color-divider);font:400 12px ui-monospace,Menlo,monospace"><span style="padding:4px 9px;background:var(--color-accent);color:var(--color-bg)">KR</span><span style="padding:4px 9px">EN</span></div>
+  <div class="btn btn-primary blueprint" style="position:relative;padding:9px 18px;font-size:14.5px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>이력서 PDF ↓</div>
+</div>
+
+<div style="position:relative;padding:80px 80px 0;display:flex;justify-content:space-between;align-items:flex-start">
+  <span class="cal" style="left:-11px;top:80px">2</span>
+  <div style="font-family:var(--font-heading);font-weight:600;font-size:104px;line-height:.98;letter-spacing:-.015em">안녕하세요,<br>김지혜입니다.</div>
+  <div style="display:flex;flex-direction:column;gap:7px;font:400 13px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 62%,transparent);text-align:right;padding-top:12px">
+    <span>github.com ↗</span><span>velog.io ↗</span><span>linkedin.com ↗</span>
+  </div>
+</div>
+
+<div style="position:relative;padding:28px 80px 0;display:flex;gap:10px;flex-wrap:wrap">
+  <span class="cal" style="left:-11px;top:28px">3</span>
+  <span class="tag tag-outline">웹 프론트엔드</span><span class="tag tag-outline">React · TypeScript</span><span class="tag tag-outline">화면 설계</span><span class="tag tag-outline">접근성</span><span class="tag tag-outline">공공데이터 API</span>
+</div>
+
+<div style="position:relative;padding:72px 80px 72px;border-bottom:1px solid var(--color-divider);margin-top:64px;border-top:1px solid var(--color-divider)">
+  <span class="cal" style="left:-11px;top:72px">4</span>
+  <div style="font-family:var(--font-heading);font-weight:600;font-size:46px;line-height:1.24;max-width:1140px;color:color-mix(in srgb,var(--color-text) 88%,transparent)">쓰는 사람이 헤매지 않는 화면을 만드는 신입 웹 개발자입니다 — 화면 설계부터 배포까지, 팀 안에서 끝까지 끌고 가는 쪽을 좋아합니다.</div>
+</div>
+
+<div style="position:relative;padding:56px 80px 0;display:flex;justify-content:space-between;align-items:baseline">
+  <span class="cal" style="left:-11px;top:56px">5</span>
+  <div style="font-family:var(--font-heading);font-weight:600;font-size:30px">Selected work</div>
+  <div style="font:400 13px ui-monospace,Menlo,monospace;color:var(--color-accent-700)">(04)</div>
+</div>
+
+<div style="padding:24px 80px 0">
+  <div style="display:flex;align-items:center;gap:32px;padding:26px 0;border-top:1px solid var(--color-divider);background:color-mix(in srgb,var(--color-accent) 6%,transparent)">
+    <span style="font:400 12px ui-monospace,Menlo,monospace;color:var(--color-accent-700);width:32px">01</span>
+    <span style="font-family:var(--font-heading);font-weight:600;font-size:40px;line-height:1;flex:none">전세보감</span>
+    <span style="font-size:15px;color:color-mix(in srgb,var(--color-text) 60%,transparent)">전세 사기 위험도 조회 · 팀 4인</span>
+    <div class="duotone ph" style="width:200px;height:120px;margin-left:auto;border:1px solid var(--color-divider)">호버 시 등장하는 썸네일</div>
+    <span style="font:400 13px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent);width:44px;text-align:right">'25</span>
+  </div>
+  <div style="display:flex;align-items:center;gap:32px;padding:26px 0;border-top:1px solid var(--color-divider)">
+    <span style="font:400 12px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 45%,transparent);width:32px">02</span>
+    <span style="font-family:var(--font-heading);font-weight:600;font-size:40px;line-height:1">프로젝트 B</span>
+    <span style="font-size:15px;color:color-mix(in srgb,var(--color-text) 60%,transparent)">개인 · Next.js</span>
+    <span style="font:400 13px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent);margin-left:auto;width:44px;text-align:right">'25</span>
+  </div>
+  <div style="display:flex;align-items:center;gap:32px;padding:26px 0;border-top:1px solid var(--color-divider)">
+    <span style="font:400 12px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 45%,transparent);width:32px">03</span>
+    <span style="font-family:var(--font-heading);font-weight:600;font-size:40px;line-height:1">프로젝트 C</span>
+    <span style="font-size:15px;color:color-mix(in srgb,var(--color-text) 60%,transparent)">개인 · Vanilla JS</span>
+    <span style="font:400 13px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent);margin-left:auto;width:44px;text-align:right">'24</span>
+  </div>
+  <div style="display:flex;align-items:center;gap:32px;padding:26px 0;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)">
+    <span style="font:400 12px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 45%,transparent);width:32px">04</span>
+    <span style="font-family:var(--font-heading);font-weight:600;font-size:40px;line-height:1">프로젝트 D</span>
+    <span style="font-size:15px;color:color-mix(in srgb,var(--color-text) 60%,transparent)">스터디 · 클론</span>
+    <span style="font:400 13px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent);margin-left:auto;width:44px;text-align:right">'24</span>
+  </div>
+</div>
+
+<div style="position:relative;padding:64px 80px 0;display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:start">
+  <span class="cal" style="left:-11px;top:64px">6</span>
+  <div class="blueprint duotone ph" style="position:relative;aspect-ratio:3/4;border:1px solid var(--color-divider)"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>프로필 사진 (3:4)</div>
+  <div style="display:flex;flex-direction:column;gap:26px;padding-top:8px">
+    <div style="display:inline-flex;align-items:center;gap:9px;font:400 13px ui-monospace,Menlo,monospace;color:var(--color-accent-700)"><span style="width:7px;height:7px;background:var(--color-accent);display:inline-block"></span>취업 준비 중 · 즉시 합류 가능</div>
+    <div style="display:flex;flex-direction:column;gap:10px;max-width:640px"><div class="ln"></div><div class="ln"></div><div class="ln" style="width:62%"></div></div>
+    <div style="display:flex;flex-direction:column;font-size:15px;max-width:640px">
+      <div style="display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid var(--color-divider)"><span style="color:color-mix(in srgb,var(--color-text) 55%,transparent)">직무</span><span>웹 프론트엔드 (신입)</span></div>
+      <div style="display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid var(--color-divider)"><span style="color:color-mix(in srgb,var(--color-text) 55%,transparent)">교육</span><span>부트캠프 수료 · 2026</span></div>
+      <div style="display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid var(--color-divider)"><span style="color:color-mix(in srgb,var(--color-text) 55%,transparent)">위치</span><span>Seoul, KR</span></div>
+      <div style="display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)"><span style="color:color-mix(in srgb,var(--color-text) 55%,transparent)">연락</span><span>me@example.com</span></div>
+    </div>
+    <div style="display:flex;gap:12px"><div class="btn btn-primary blueprint" style="position:relative;padding:13px 26px;font-size:16px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>이력서 PDF 다운로드 ↓</div><div class="btn btn-secondary" style="padding:13px 26px;font-size:16px">About 더 보기 →</div></div>
+  </div>
+</div>
+
+<div style="position:relative;margin-top:88px;background:var(--color-accent-900);color:var(--color-bg);padding:72px 80px;overflow:hidden">
+  <span class="cal" style="left:12px;top:72px;background:var(--color-bg);color:var(--color-accent-900)">7</span>
+  <div style="display:flex;gap:48px;align-items:baseline;font-family:var(--font-heading);font-weight:600;font-size:92px;line-height:1;white-space:nowrap;opacity:.96">
+    <span>— 함께 일해요</span><span style="opacity:.45">— 함께 일해요</span><span style="opacity:.2">— 함께 일해요</span>
+  </div>
+  <div style="display:flex;justify-content:space-between;margin-top:56px;font:400 13px ui-monospace,Menlo,monospace;opacity:.75"><span>me@example.com</span><span>github.com/…</span><span>© 2026 KIM JIHYE</span></div>
+</div>
+</div>
+<div class="legend spec">
+  <div><span class="n">1</span><span><b>인라인 콤마 내비</b> — Maelle의 "Home, Work, Info, Contact" 한 줄 배치 + 현지 시각. 우측 CTA는 Book a Call 대신 <b>이력서 PDF</b>로 치환(구직용).</span></div>
+  <div><span class="n">2</span><span><b>초대형 인사 H1</b> — 104px/0.98. 우측에 링크 3줄만. 히어로에서 문장 설명 삭제 — 다음 블록으로 미룸.</span></div>
+  <div><span class="n">3</span><span><b>디시플린 태그</b> — 원본의 "Visual Identity / Web design" 자리를 직무·기술 태그로.</span></div>
+  <div><span class="n">4</span><span><b>스테이트먼트 블록</b> — 46px 큰 본문 한 문단, 위아래 hairline. 자기소개는 여기 한 곳에만.</span></div>
+  <div><span class="n">5</span><span><b>Selected work (04)</b> — 개수를 괄호로 표기하는 원본 규칙 유지.</span></div>
+  <div><span class="n">6</span><span><b>리스트형 작업</b> — 카드 그리드 대신 행 리스트, 호버 시 썸네일이 행 안에 등장(01행이 호버 상태). 신입 포트폴리오라 4행으로 짧게.</span></div>
+  <div><span class="n">7</span><span><b>메타 + 대형 CTA 밴드</b> — 원본의 "- Let's Talk" 마키를 accent-900 면 위 대형 텍스트 3연으로. 좌→우 자동 스크롤.</span></div>
+  <div><span class="n">·</span><span><b>3a와의 차이</b> — 프로젝트 카드 그리드 → 행 리스트, 스펙시트 바 → 프로필 옆 정보 테이블, 히어로 사진 → 하단 About 블록으로 이동.</span></div>
+</div>
+</div>
+
+<div class="dv-opt" id="4b">
+<div class="dv-olabel"><a class="dv-oid" href="#4b">4b</a>Work 인덱스 — 행 리스트 + 우측 고정 미리보기</div>
+<div class="wf blueprint" style="width:1440px;position:relative;border:1px solid var(--color-divider)">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+<div class="nav" style="gap:32px;padding:0 80px;height:72px;border-bottom:1px solid var(--color-divider)">
+  <span class="nav-brand" style="font-size:21px">./</span>
+  <div style="display:flex;gap:5px;font-size:14.5px;margin-right:auto"><span style="color:color-mix(in srgb,var(--color-text) 55%,transparent)">Home,</span><span>Work,</span><span style="color:color-mix(in srgb,var(--color-text) 55%,transparent)">Info,</span><span style="color:color-mix(in srgb,var(--color-text) 55%,transparent)">Contact</span></div>
+  <span style="font:400 12.5px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 60%,transparent)">Seoul, 14:20 KST</span>
+  <div style="display:flex;border:1px solid var(--color-divider);font:400 12px ui-monospace,Menlo,monospace"><span style="padding:4px 9px;background:var(--color-accent);color:var(--color-bg)">KR</span><span style="padding:4px 9px">EN</span></div>
+</div>
+<div style="padding:64px 80px 32px;display:flex;justify-content:space-between;align-items:flex-end">
+  <div style="font-family:var(--font-heading);font-weight:600;font-size:76px;line-height:1">My Work.</div>
+  <div style="display:flex;gap:8px"><span class="tag tag-outline">전체 04</span><span class="tag">팀</span><span class="tag">개인</span><span class="tag">스터디</span></div>
+</div>
+<div style="display:grid;grid-template-columns:8fr 4fr;gap:40px;padding:0 80px 72px;align-items:start">
+  <div>
+    <div style="display:flex;gap:24px;align-items:baseline;padding:28px 0;border-top:1px solid var(--color-divider);background:color-mix(in srgb,var(--color-accent) 6%,transparent)">
+      <span style="font:400 12px ui-monospace,Menlo,monospace;color:var(--color-accent-700);width:32px">01</span>
+      <div style="flex:1"><div style="font-family:var(--font-heading);font-weight:600;font-size:36px;line-height:1.05">전세보감</div><div style="font-size:14.5px;color:color-mix(in srgb,var(--color-text) 60%,transparent);margin-top:6px">React · TypeScript · 공공데이터 API · 팀 4인</div></div>
+      <span style="font:400 13px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent)">'25</span>
+    </div>
+    <div style="display:flex;gap:24px;align-items:baseline;padding:28px 0;border-top:1px solid var(--color-divider)">
+      <span style="font:400 12px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 45%,transparent);width:32px">02</span>
+      <div style="flex:1"><div style="font-family:var(--font-heading);font-weight:600;font-size:36px;line-height:1.05">프로젝트 B</div><div style="font-size:14.5px;color:color-mix(in srgb,var(--color-text) 60%,transparent);margin-top:6px">Next.js · 개인</div></div>
+      <span style="font:400 13px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent)">'25</span>
+    </div>
+    <div style="display:flex;gap:24px;align-items:baseline;padding:28px 0;border-top:1px solid var(--color-divider)">
+      <span style="font:400 12px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 45%,transparent);width:32px">03</span>
+      <div style="flex:1"><div style="font-family:var(--font-heading);font-weight:600;font-size:36px;line-height:1.05">프로젝트 C</div><div style="font-size:14.5px;color:color-mix(in srgb,var(--color-text) 60%,transparent);margin-top:6px">Vanilla JS · 개인</div></div>
+      <span style="font:400 13px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent)">'24</span>
+    </div>
+    <div style="display:flex;gap:24px;align-items:baseline;padding:28px 0;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)">
+      <span style="font:400 12px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 45%,transparent);width:32px">04</span>
+      <div style="flex:1"><div style="font-family:var(--font-heading);font-weight:600;font-size:36px;line-height:1.05">프로젝트 D</div><div style="font-size:14.5px;color:color-mix(in srgb,var(--color-text) 60%,transparent);margin-top:6px">스터디 · 클론 코딩</div></div>
+      <span style="font:400 13px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent)">'24</span>
+    </div>
+  </div>
+  <div style="position:sticky;top:20px;display:flex;flex-direction:column;gap:14px">
+    <div class="blueprint duotone ph" style="position:relative;aspect-ratio:4/3;border:1px solid var(--color-divider)"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>선택 행 미리보기</div>
+    <div style="display:flex;flex-direction:column;gap:8px"><div class="ln" style="height:9px"></div><div class="ln" style="height:9px;width:70%"></div></div>
+    <div class="btn btn-secondary" style="padding:11px 18px;font-size:15px">케이스 스터디 읽기 →</div>
+  </div>
+</div>
+</div>
+<div class="legend spec" style="grid-template-columns:1fr">
+  <div><span class="n">·</span><span><b>목록 페이지</b> — 홈의 Selected work를 확장한 형태. 우측 미리보기는 sticky, 행 호버/포커스에 따라 교체. 필터 태그는 4개 이하일 때만 노출.</span></div>
+</div>
+</div>
+
+</div>
+<p class="spec" style="margin-top:26px">Framer MCP에 연결된 프로젝트는 빈 페이지라 레이어를 읽지 못했고, 공개 템플릿(maelle.framer.website)의 구조·타이포 리듬을 참고했습니다. 편집기에서 Maelle 사본을 열어두시면 실제 레이어·색·폰트까지 그대로 가져올 수 있습니다.</p>
+</section>
+
+<section class="dv-turn" id="t3">
+<div class="dv-thd"><a class="dv-tid" href="#t3">3</a><span class="dv-tname">확정 방향 상세 와이어프레임 — 홈 A · 탑바 내비 · 프로젝트 상세 A (1440 실측)</span></div>
+<div class="dv-opts">
+
+<div class="dv-opt" id="3a">
+<div class="dv-olabel"><a class="dv-oid" href="#3a">3a</a>홈 — 데스크톱 1440 전체 스크롤</div>
+<div class="wf blueprint" style="width:1440px;position:relative;border:1px solid var(--color-divider)">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+
+<div style="position:absolute;inset:0;pointer-events:none;padding:0 80px;display:grid;grid-template-columns:repeat(12,1fr);gap:24px;z-index:1"><div style="background:color-mix(in srgb,var(--color-accent) 5%,transparent)"></div><div style="background:color-mix(in srgb,var(--color-accent) 5%,transparent)"></div><div style="background:color-mix(in srgb,var(--color-accent) 5%,transparent)"></div><div style="background:color-mix(in srgb,var(--color-accent) 5%,transparent)"></div><div style="background:color-mix(in srgb,var(--color-accent) 5%,transparent)"></div><div style="background:color-mix(in srgb,var(--color-accent) 5%,transparent)"></div><div style="background:color-mix(in srgb,var(--color-accent) 5%,transparent)"></div><div style="background:color-mix(in srgb,var(--color-accent) 5%,transparent)"></div><div style="background:color-mix(in srgb,var(--color-accent) 5%,transparent)"></div><div style="background:color-mix(in srgb,var(--color-accent) 5%,transparent)"></div><div style="background:color-mix(in srgb,var(--color-accent) 5%,transparent)"></div><div style="background:color-mix(in srgb,var(--color-accent) 5%,transparent)"></div></div>
+
+<div style="position:relative;z-index:2">
+<div class="nav" style="position:relative;gap:32px;padding:0 80px;height:72px;border-bottom:1px solid var(--color-divider);background:var(--color-bg)">
+  <span class="cal" style="left:-11px;top:25px">1</span>
+  <span class="nav-brand" style="font-size:21px;letter-spacing:.02em">KIM JIHYE<span style="color:var(--color-accent-700);font-weight:400"> — WEB DEVELOPER</span></span>
+  <nav style="display:flex;gap:28px;font-size:14.5px">
+    <span style="border-bottom:2px solid var(--color-accent);padding-bottom:3px">Home</span>
+    <span style="color:color-mix(in srgb,var(--color-text) 62%,transparent)">Projects</span>
+    <span style="color:color-mix(in srgb,var(--color-text) 62%,transparent)">About</span>
+    <span style="color:color-mix(in srgb,var(--color-text) 62%,transparent)">Contact</span>
+  </nav>
+  <div style="display:flex;border:1px solid color-mix(in srgb,var(--color-text) 28%,transparent);font:400 12px ui-monospace,Menlo,monospace"><span style="padding:4px 9px;background:var(--color-accent);color:#fff">KR</span><span style="padding:4px 9px">EN</span></div>
+  <div class="btn btn-primary blueprint" style="position:relative;padding:9px 18px;font-size:14.5px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>이력서 PDF ↓</div>
+</div>
+
+<div style="position:relative;padding:96px 80px 72px;display:grid;grid-template-columns:7fr 5fr;gap:24px;align-items:center">
+  <span class="cal" style="left:-11px;top:96px">2</span>
+  <div style="display:flex;flex-direction:column;gap:26px">
+    <div class="kick">Frontend · React · TypeScript · 2026 신입</div>
+    <div style="font-family:var(--font-heading);font-weight:600;font-size:68px;line-height:1.06;letter-spacing:-.01em">쓰는 사람이 헤매지<br>않는 화면을 만듭니다.</div>
+    <div style="display:flex;flex-direction:column;gap:9px;max-width:560px">
+      <div class="ln"></div><div class="ln"></div><div class="ln" style="width:58%"></div>
+    </div>
+    <div style="display:flex;gap:12px;padding-top:6px">
+      <div class="btn btn-primary blueprint" style="position:relative;padding:13px 26px;font-size:16px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>프로젝트 보기</div>
+      <div class="btn btn-secondary" style="padding:13px 26px;font-size:16px">이력서 PDF 다운로드 ↓</div>
+    </div>
+    <div style="display:flex;gap:20px;padding-top:12px;font:400 13px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 60%,transparent)"><span>GitHub ↗</span><span>Velog ↗</span><span>me@example.com</span></div>
+  </div>
+  <div class="blueprint duotone ph" style="position:relative;aspect-ratio:4/5;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent)"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i><span class="cal" style="right:-11px;top:20px">3</span>프로필 사진<br>(.duotone · 4:5 · 480×600)</div>
+</div>
+
+<div style="position:relative;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)">
+  <span class="cal" style="left:-11px;top:32px">4</span>
+  <div style="padding:26px 32px;border-right:1px solid var(--color-divider);padding-left:80px"><div class="kick">Projects</div><div style="font-family:var(--font-heading);font-weight:600;font-size:34px;line-height:1.1;margin-top:6px">04</div></div>
+  <div style="padding:26px 32px;border-right:1px solid var(--color-divider)"><div class="kick">Main stack</div><div style="font-family:var(--font-heading);font-weight:600;font-size:34px;line-height:1.1;margin-top:6px">React · TS</div></div>
+  <div style="padding:26px 32px;border-right:1px solid var(--color-divider)"><div class="kick">Education</div><div style="font-family:var(--font-heading);font-weight:600;font-size:34px;line-height:1.1;margin-top:6px">부트캠프 수료</div></div>
+  <div style="padding:26px 80px 26px 32px"><div class="kick">Base</div><div style="font-family:var(--font-heading);font-weight:600;font-size:34px;line-height:1.1;margin-top:6px">Seoul, KR</div></div>
+</div>
+
+<div style="position:relative;padding:72px 80px 0;display:flex;justify-content:space-between;align-items:flex-end">
+  <span class="cal" style="left:-11px;top:72px">5</span>
+  <div><div class="kick">Selected work</div><div style="font-family:var(--font-heading);font-weight:600;font-size:40px;line-height:1.1;margin-top:8px">대표 프로젝트</div></div>
+  <div style="font-size:14px;color:color-mix(in srgb,var(--color-text) 62%,transparent)">전체 프로젝트 보기 →</div>
+</div>
+
+<div style="padding:28px 80px 0">
+  <div class="blueprint" style="position:relative;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent)">
+    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="duotone ph" style="height:420px;border-bottom:1px solid var(--color-divider)">전세보감 — 대표 화면 목업 (풀폭 1280×420 · .duotone)</div>
+    <div style="display:grid;grid-template-columns:8fr 4fr;gap:24px;padding:28px 32px;align-items:start">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div class="kick">01 · 팀 프로젝트 · 2025</div>
+        <div style="font-family:var(--font-heading);font-weight:600;font-size:34px;line-height:1.1">전세보감</div>
+        <div style="display:flex;flex-direction:column;gap:8px;max-width:640px"><div class="ln"></div><div class="ln" style="width:72%"></div></div>
+        <div style="display:flex;gap:8px;padding-top:6px;font:400 12px ui-monospace,Menlo,monospace">
+          <span class="tag tag-outline">React</span>
+          <span class="tag tag-outline">TypeScript</span>
+          <span class="tag tag-outline">공공데이터 API</span>
+          <span class="tag tag-outline">팀 4인</span>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:0;font-size:13.5px">
+        <div style="display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid var(--color-divider)"><span style="color:color-mix(in srgb,var(--color-text) 55%,transparent)">역할</span><span>프론트엔드 · 화면 설계</span></div>
+        <div style="display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid var(--color-divider)"><span style="color:color-mix(in srgb,var(--color-text) 55%,transparent)">기간</span><span>2025.03 – 06</span></div>
+        <div style="display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)"><span style="color:color-mix(in srgb,var(--color-text) 55%,transparent)">링크</span><span>GitHub · 배포 ↗</span></div>
+        <div style="margin-top:14px;font-family:var(--font-heading);font-weight:600;font-size:15px;color:var(--color-accent-700)">케이스 스터디 읽기 →</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="position:relative;padding:24px 80px 0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px">
+  <span class="cal" style="left:-11px;top:24px">6</span>
+  <div class="blueprint" style="position:relative;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent)"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="duotone ph" style="height:200px;border-bottom:1px solid var(--color-divider)">화면 목업 4:3</div>
+    <div style="padding:18px 20px;display:flex;flex-direction:column;gap:9px"><div class="kick">02 · 개인</div><div style="font-family:var(--font-heading);font-weight:600;font-size:23px">프로젝트 B</div><div class="ln" style="height:9px"></div><div class="ln" style="height:9px;width:66%"></div></div>
+  </div>
+  <div class="blueprint" style="position:relative;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent)"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="duotone ph" style="height:200px;border-bottom:1px solid var(--color-divider)">화면 목업 4:3</div>
+    <div style="padding:18px 20px;display:flex;flex-direction:column;gap:9px"><div class="kick">03 · 개인</div><div style="font-family:var(--font-heading);font-weight:600;font-size:23px">프로젝트 C</div><div class="ln" style="height:9px"></div><div class="ln" style="height:9px;width:66%"></div></div>
+  </div>
+  <div class="blueprint" style="position:relative;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent)"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="duotone ph" style="height:200px;border-bottom:1px solid var(--color-divider)">화면 목업 4:3</div>
+    <div style="padding:18px 20px;display:flex;flex-direction:column;gap:9px"><div class="kick">04 · 스터디</div><div style="font-family:var(--font-heading);font-weight:600;font-size:23px">프로젝트 D</div><div class="ln" style="height:9px"></div><div class="ln" style="height:9px;width:66%"></div></div>
+  </div>
+</div>
+
+<div style="position:relative;margin:80px 0 0;background:var(--color-accent-900);color:#fff;padding:64px 80px;display:grid;grid-template-columns:7fr 5fr;gap:24px;align-items:center">
+  <span class="cal" style="left:-11px;top:64px;background:#fff;color:var(--color-accent-900)">7</span>
+  <div style="display:flex;flex-direction:column;gap:18px">
+    <div class="kick" style="color:var(--color-accent-300)">Contact</div>
+    <div style="font-family:var(--font-heading);font-weight:600;font-size:44px;line-height:1.1">함께 만들 이야기가 있다면<br>편하게 연락 주세요.</div>
+  </div>
+  <div style="display:flex;flex-direction:column;font-size:14.5px">
+    <div style="display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid rgba(255,255,255,.28)"><span style="opacity:.65">Email</span><span>me@example.com</span></div>
+    <div style="display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid rgba(255,255,255,.28)"><span style="opacity:.65">GitHub</span><span>github.com/…</span></div>
+    <div style="display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid rgba(255,255,255,.28);border-bottom:1px solid rgba(255,255,255,.28)"><span style="opacity:.65">Résumé</span><span>PDF 다운로드 ↓</span></div>
+  </div>
+</div>
+
+<div style="display:flex;justify-content:space-between;padding:22px 80px;font:400 12px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent)"><span>© 2026 KIM JIHYE</span><span>Built with React · Deployed on Vercel</span></div>
+</div>
+</div>
+<div class="legend spec">
+  <div><span class="n">1</span><span><b>탑바 72px 고정</b> — 스크롤 시 sticky, 배경 불투명 + 하단 1px 라인. 우측 순서: 언어 토글 → 이력서 CTA(유일한 solid 버튼).</span></div>
+  <div><span class="n">2</span><span><b>히어로</b> — 7:5 그리드, H1 Barlow Condensed 68/1.06. 상단 여백 96px.</span></div>
+  <div><span class="n">3</span><span><b>프로필 사진</b> — 4:5, .duotone 처리 + 코너 등록마크. 없으면 이 칸을 대표 프로젝트 목업으로 대체 가능.</span></div>
+  <div><span class="n">4</span><span><b>스펙시트 바</b> — 4칸 등분, 위아래 hairline. 숫자·키워드만, 문장 금지.</span></div>
+  <div><span class="n">5</span><span><b>섹션 헤더</b> — 좌측 kicker+제목, 우측 "전체 보기" 링크. 모든 섹션 동일 패턴.</span></div>
+  <div><span class="n">6</span><span><b>서브 프로젝트 3열</b> — 대표 1개는 풀폭, 나머지는 동일 카드. 카드 클릭 → 상세 <a href="#3b">3b</a>.</span></div>
+  <div><span class="n">7</span><span><b>연락 밴드</b> — 유일한 어두운 면(accent-900). 폼 없이 링크 목록으로 마찰 최소화.</span></div>
+  <div><span class="n">·</span><span><b>그리드</b> — 12컬럼 / gutter 24 / 좌우 마진 80. 배경의 옅은 세로줄이 컬럼 가이드.</span></div>
+</div>
+</div>
+
+<div class="dv-opt" id="3b">
+<div class="dv-olabel"><a class="dv-oid" href="#3b">3b</a>프로젝트 상세 A — 스펙시트 + 문제 / 과정 / 결과</div>
+<div class="wf blueprint" style="width:1440px;position:relative;border:1px solid var(--color-divider)">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+
+<div class="nav" style="gap:32px;padding:0 80px;height:72px;border-bottom:1px solid var(--color-divider)">
+  <span class="nav-brand" style="font-size:21px">KIM JIHYE<span style="color:var(--color-accent-700);font-weight:400"> — WEB DEVELOPER</span></span>
+  <nav style="display:flex;gap:28px;font-size:14.5px"><span style="color:color-mix(in srgb,var(--color-text) 62%,transparent)">Home</span><span style="border-bottom:2px solid var(--color-accent);padding-bottom:3px">Projects</span><span style="color:color-mix(in srgb,var(--color-text) 62%,transparent)">About</span><span style="color:color-mix(in srgb,var(--color-text) 62%,transparent)">Contact</span></nav>
+  <div style="display:flex;border:1px solid color-mix(in srgb,var(--color-text) 28%,transparent);font:400 12px ui-monospace,Menlo,monospace"><span style="padding:4px 9px;background:var(--color-accent);color:#fff">KR</span><span style="padding:4px 9px">EN</span></div>
+  <div class="btn btn-primary blueprint" style="position:relative;padding:9px 18px;font-size:14.5px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>이력서 PDF ↓</div>
+</div>
+
+<div style="position:relative;padding:20px 80px;border-bottom:1px solid var(--color-divider);font:400 12.5px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 60%,transparent)">
+  <span class="cal" style="left:-11px;top:16px">1</span>← Projects / 전세보감
+</div>
+
+<div style="position:relative;padding:64px 80px 40px;display:grid;grid-template-columns:8fr 4fr;gap:24px;align-items:end">
+  <span class="cal" style="left:-11px;top:64px">2</span>
+  <div style="display:flex;flex-direction:column;gap:18px">
+    <div class="kick">Case study 01 · 팀 프로젝트 · 2025</div>
+    <div style="font-family:var(--font-heading);font-weight:600;font-size:60px;line-height:1.05">전세보감</div>
+    <div style="font-size:19px;line-height:1.55;max-width:660px;color:color-mix(in srgb,var(--color-text) 78%,transparent)">한 줄 요약 — 이 서비스가 누구의 어떤 문제를 어떻게 줄였는지. 두 줄을 넘기지 않습니다.</div>
+  </div>
+  <div style="display:flex;gap:10px;justify-content:flex-end;font-family:var(--font-heading);font-weight:600;font-size:15px">
+    <div class="btn btn-secondary" style="padding:11px 20px;font-size:15px">GitHub ↗</div>
+    <div class="btn btn-primary blueprint" style="position:relative;padding:11px 20px;font-size:15px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>서비스 보기 ↗</div>
+  </div>
+</div>
+
+<div style="position:relative;padding:0 80px">
+  <span class="cal" style="left:-11px;top:0">3</span>
+  <div class="blueprint" style="position:relative;display:grid;grid-template-columns:repeat(5,1fr);border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent)">
+    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div style="padding:18px 22px;border-right:1px solid var(--color-divider)"><div class="kick">Role</div><div style="font-size:16px;margin-top:5px">프론트엔드</div></div>
+    <div style="padding:18px 22px;border-right:1px solid var(--color-divider)"><div class="kick">Period</div><div style="font-size:16px;margin-top:5px">2025.03 – 06 (4개월)</div></div>
+    <div style="padding:18px 22px;border-right:1px solid var(--color-divider)"><div class="kick">Team</div><div style="font-size:16px;margin-top:5px">4인 (FE 2 · BE 2)</div></div>
+    <div style="padding:18px 22px;border-right:1px solid var(--color-divider)"><div class="kick">Stack</div><div style="font-size:16px;margin-top:5px">React · TS · Vite</div></div>
+    <div style="padding:18px 22px"><div class="kick">My contribution</div><div style="font-size:16px;margin-top:5px">화면 설계 · 지도 뷰 · 상태관리</div></div>
+  </div>
+</div>
+
+<div style="padding:32px 80px 0"><div class="blueprint duotone ph" style="position:relative;height:520px;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent)"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>히어로 목업 — 대표 화면 1장 (1280×520 · .duotone)</div></div>
+
+<div style="position:relative;padding:72px 80px 0;display:grid;grid-template-columns:3fr 9fr;gap:24px;border-top:1px solid var(--color-divider);margin-top:72px">
+  <span class="cal" style="left:-11px;top:72px">4</span>
+  <div><div class="kick">01</div><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1.1;margin-top:6px">문제</div></div>
+  <div style="display:flex;flex-direction:column;gap:20px;max-width:900px">
+    <div style="display:flex;flex-direction:column;gap:10px"><div class="ln"></div><div class="ln"></div><div class="ln" style="width:64%"></div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px">
+      <div style="border-left:2px solid var(--color-accent);padding:8px 0 8px 14px"><div class="kick">사용자 관점</div><div class="ln" style="margin-top:9px"></div><div class="ln" style="margin-top:7px;width:70%"></div></div>
+      <div style="border-left:2px solid var(--color-accent);padding:8px 0 8px 14px"><div class="kick">데이터 관점</div><div class="ln" style="margin-top:9px"></div><div class="ln" style="margin-top:7px;width:70%"></div></div>
+      <div style="border-left:2px solid var(--color-accent);padding:8px 0 8px 14px"><div class="kick">제약</div><div class="ln" style="margin-top:9px"></div><div class="ln" style="margin-top:7px;width:70%"></div></div>
+    </div>
+  </div>
+</div>
+
+<div style="position:relative;padding:64px 80px 0;display:grid;grid-template-columns:3fr 9fr;gap:24px">
+  <span class="cal" style="left:-11px;top:64px">5</span>
+  <div><div class="kick">02</div><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1.1;margin-top:6px">내가 한 일</div><div style="font-size:13.5px;color:color-mix(in srgb,var(--color-text) 58%,transparent);margin-top:10px">팀 작업과 내 몫을 분명히 구분해서 적습니다.</div></div>
+  <div style="display:flex;flex-direction:column;gap:28px">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+      <div class="blueprint duotone ph" style="position:relative;height:280px;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent)"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Before — 개선 전 화면</div>
+      <div class="blueprint duotone ph" style="position:relative;height:280px;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent)"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>After — 개선 후 화면</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;max-width:860px"><div class="ln"></div><div class="ln"></div><div class="ln" style="width:52%"></div></div>
+    <div class="blueprint duotone ph" style="position:relative;height:300px;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent)"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>데이터 흐름 / 컴포넌트 구조도 (직접 그린 다이어그램)</div>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--color-divider)"><span style="flex:none;width:112px" class="kick">트러블 01</span><div style="flex:1;display:flex;flex-direction:column;gap:8px"><div class="ln"></div><div class="ln" style="width:74%"></div></div></div>
+      <div style="display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--color-divider)"><span style="flex:none;width:112px" class="kick">트러블 02</span><div style="flex:1;display:flex;flex-direction:column;gap:8px"><div class="ln"></div><div class="ln" style="width:74%"></div></div></div>
+    </div>
+  </div>
+</div>
+
+<div style="position:relative;padding:64px 80px 0;display:grid;grid-template-columns:3fr 9fr;gap:24px">
+  <span class="cal" style="left:-11px;top:64px">6</span>
+  <div><div class="kick">03</div><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1.1;margin-top:6px">결과 · 배운 점</div></div>
+  <div style="display:flex;flex-direction:column;gap:24px">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+      <div class="blueprint" style="position:relative;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent);padding:22px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i><div style="font-family:var(--font-heading);font-weight:600;font-size:42px;line-height:1">00%</div><div class="kick" style="margin-top:8px">지표 이름</div></div>
+      <div class="blueprint" style="position:relative;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent);padding:22px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i><div style="font-family:var(--font-heading);font-weight:600;font-size:42px;line-height:1">00</div><div class="kick" style="margin-top:8px">지표 이름</div></div>
+      <div class="blueprint" style="position:relative;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent);padding:22px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i><div style="font-family:var(--font-heading);font-weight:600;font-size:42px;line-height:1">0초</div><div class="kick" style="margin-top:8px">지표 이름</div></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;max-width:860px"><div class="ln"></div><div class="ln"></div><div class="ln" style="width:44%"></div></div>
+  </div>
+</div>
+
+<div style="position:relative;margin-top:80px;border-top:1px solid var(--color-divider);display:grid;grid-template-columns:1fr 1fr">
+  <span class="cal" style="left:-11px;top:36px">7</span>
+  <div style="padding:36px 40px 36px 80px;border-right:1px solid var(--color-divider)"><div class="kick">← 이전 프로젝트</div><div style="font-family:var(--font-heading);font-weight:600;font-size:28px;margin-top:8px">프로젝트 D</div></div>
+  <div style="padding:36px 80px 36px 40px;text-align:right"><div class="kick">다음 프로젝트 →</div><div style="font-family:var(--font-heading);font-weight:600;font-size:28px;margin-top:8px">프로젝트 B</div></div>
+</div>
+<div style="display:flex;justify-content:space-between;padding:22px 80px;border-top:1px solid var(--color-divider);font:400 12px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 55%,transparent)"><span>© 2026 KIM JIHYE</span><span>Résumé PDF ↓</span></div>
+</div>
+<div class="legend spec">
+  <div><span class="n">1</span><span><b>브레드크럼</b> — 목록으로 돌아가는 유일한 경로. 상세는 탑바 Projects가 활성.</span></div>
+  <div><span class="n">2</span><span><b>타이틀 블록</b> — H1 60 + 한 줄 요약(19px, 2줄 이내) + 외부 링크 2개.</span></div>
+  <div><span class="n">3</span><span><b>스펙시트 5칸</b> — 역할/기간/팀/스택/내 기여. 신입 포트폴리오에서 채용자가 먼저 보는 곳.</span></div>
+  <div><span class="n">4</span><span><b>01 문제</b> — 3:9 라벨/본문 구조. 3열 관점 카드로 문제를 쪼갬.</span></div>
+  <div><span class="n">5</span><span><b>02 내가 한 일</b> — before/after 2컷 → 구조도 → 트러블슈팅 2건. 상세의 분량 대부분.</span></div>
+  <div><span class="n">6</span><span><b>03 결과</b> — 숫자 3개 + 배운 점 문단. 숫자가 없으면 정성 지표 문장으로 대체.</span></div>
+  <div><span class="n">7</span><span><b>이전/다음</b> — 목록으로 돌아가지 않고 이어 읽게 하는 장치.</span></div>
+  <div><span class="n">·</span><span><b>세로 리듬</b> — 섹션 간 64–80, 라벨 열 고정 3컬럼으로 전 섹션 좌측 정렬 일치.</span></div>
+</div>
+</div>
+
+<div class="dv-opt" id="3c">
+<div class="dv-olabel"><a class="dv-oid" href="#3c">3c</a>모바일 390 — 홈 / 상세 (탑바는 햄버거 + 시트)</div>
+<div style="display:flex;gap:28px;align-items:flex-start">
+<div class="wf blueprint" style="width:390px;position:relative;border:1px solid var(--color-divider)">
+  <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+  <div style="display:flex;align-items:center;justify-content:space-between;padding:0 20px;height:56px;border-bottom:1px solid var(--color-divider)"><span style="font-family:var(--font-heading);font-weight:600;font-size:17px">KIM JIHYE</span><div style="display:flex;gap:12px;align-items:center"><span style="font:400 11px ui-monospace,Menlo,monospace;color:var(--color-accent-700)">KR/EN</span><span style="font-size:18px">☰</span></div></div>
+  <div style="padding:36px 20px 28px;display:flex;flex-direction:column;gap:18px">
+    <div class="kick">Frontend · React · TypeScript</div>
+    <div style="font-family:var(--font-heading);font-weight:600;font-size:38px;line-height:1.08">쓰는 사람이<br>헤매지 않는<br>화면을 만듭니다.</div>
+    <div style="display:flex;flex-direction:column;gap:8px"><div class="ln" style="height:9px"></div><div class="ln" style="height:9px;width:70%"></div></div>
+    <div class="btn btn-primary blueprint" style="position:relative;padding:15px;font-size:16px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>프로젝트 보기</div>
+    <div class="btn btn-secondary" style="padding:15px;font-size:16px">이력서 PDF ↓</div>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)">
+    <div style="padding:16px 20px;border-right:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)"><div class="kick">Projects</div><div style="font-family:var(--font-heading);font-weight:600;font-size:24px;margin-top:4px">04</div></div>
+    <div style="padding:16px 20px;border-bottom:1px solid var(--color-divider)"><div class="kick">Stack</div><div style="font-family:var(--font-heading);font-weight:600;font-size:24px;margin-top:4px">React · TS</div></div>
+    <div style="padding:16px 20px;border-right:1px solid var(--color-divider)"><div class="kick">Education</div><div style="font-family:var(--font-heading);font-weight:600;font-size:24px;margin-top:4px">부트캠프</div></div>
+    <div style="padding:16px 20px"><div class="kick">Base</div><div style="font-family:var(--font-heading);font-weight:600;font-size:24px;margin-top:4px">Seoul</div></div>
+  </div>
+  <div style="padding:28px 20px;display:flex;flex-direction:column;gap:16px">
+    <div><div class="kick">Selected work</div><div style="font-family:var(--font-heading);font-weight:600;font-size:26px;margin-top:5px">대표 프로젝트</div></div>
+    <div class="blueprint" style="position:relative;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent)"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i><div class="duotone ph" style="height:210px;border-bottom:1px solid var(--color-divider)">대표 목업</div><div style="padding:16px 18px;display:flex;flex-direction:column;gap:8px"><div class="kick">01 · 팀 · 2025</div><div style="font-family:var(--font-heading);font-weight:600;font-size:22px">전세보감</div><div class="ln" style="height:9px"></div><div class="ln" style="height:9px;width:62%"></div></div></div>
+    <div class="blueprint" style="position:relative;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent)"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i><div class="duotone ph" style="height:150px;border-bottom:1px solid var(--color-divider)">목업</div><div style="padding:16px 18px;display:flex;flex-direction:column;gap:8px"><div class="kick">02 · 개인</div><div style="font-family:var(--font-heading);font-weight:600;font-size:22px">프로젝트 B</div></div></div>
+  </div>
+  <div style="background:var(--color-accent-900);color:#fff;padding:32px 20px;display:flex;flex-direction:column;gap:14px">
+    <div class="kick" style="color:var(--color-accent-300)">Contact</div>
+    <div style="font-family:var(--font-heading);font-weight:600;font-size:28px;line-height:1.12">함께 만들 이야기가<br>있다면 연락 주세요.</div>
+    <div style="display:flex;flex-direction:column;font-size:14px">
+      <div style="display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid rgba(255,255,255,.28)"><span style="opacity:.65">Email</span><span>me@example.com</span></div>
+      <div style="display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid rgba(255,255,255,.28);border-bottom:1px solid rgba(255,255,255,.28)"><span style="opacity:.65">GitHub</span><span>github.com/…</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="wf blueprint" style="width:390px;position:relative;border:1px solid var(--color-divider)">
+  <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+  <div style="display:flex;align-items:center;justify-content:space-between;padding:0 20px;height:56px;border-bottom:1px solid var(--color-divider)"><span style="font:400 12px ui-monospace,Menlo,monospace;color:color-mix(in srgb,var(--color-text) 60%,transparent)">← Projects</span><span style="font-size:18px">☰</span></div>
+  <div style="padding:28px 20px 20px;display:flex;flex-direction:column;gap:12px">
+    <div class="kick">Case study 01 · 팀 · 2025</div>
+    <div style="font-family:var(--font-heading);font-weight:600;font-size:38px;line-height:1.05">전세보감</div>
+    <div style="font-size:16px;line-height:1.5;color:color-mix(in srgb,var(--color-text) 78%,transparent)">한 줄 요약 — 누구의 어떤 문제를 어떻게 줄였는지.</div>
+  </div>
+  <div style="padding:0 20px"><div class="blueprint" style="position:relative;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent);display:grid;grid-template-columns:1fr 1fr"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div style="padding:13px 15px;border-right:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)"><div class="kick">Role</div><div style="font-size:14px;margin-top:4px">프론트엔드</div></div>
+    <div style="padding:13px 15px;border-bottom:1px solid var(--color-divider)"><div class="kick">Period</div><div style="font-size:14px;margin-top:4px">2025.03–06</div></div>
+    <div style="padding:13px 15px;border-right:1px solid var(--color-divider)"><div class="kick">Team</div><div style="font-size:14px;margin-top:4px">4인</div></div>
+    <div style="padding:13px 15px"><div class="kick">Stack</div><div style="font-size:14px;margin-top:4px">React · TS</div></div>
+  </div></div>
+  <div style="padding:20px"><div class="blueprint duotone ph" style="position:relative;height:240px;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent)"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>히어로 목업</div></div>
+  <div style="padding:0 20px 28px;display:flex;flex-direction:column;gap:22px">
+    <div style="border-top:1px solid var(--color-divider);padding-top:18px"><div class="kick">01</div><div style="font-family:var(--font-heading);font-weight:600;font-size:24px;margin:5px 0 12px">문제</div><div style="display:flex;flex-direction:column;gap:8px"><div class="ln" style="height:9px"></div><div class="ln" style="height:9px"></div><div class="ln" style="height:9px;width:56%"></div></div></div>
+    <div style="border-top:1px solid var(--color-divider);padding-top:18px"><div class="kick">02</div><div style="font-family:var(--font-heading);font-weight:600;font-size:24px;margin:5px 0 12px">내가 한 일</div><div style="display:flex;flex-direction:column;gap:12px"><div class="duotone ph" style="height:170px;border:1px solid color-mix(in srgb,var(--color-text) 20%,transparent)">Before</div><div class="duotone ph" style="height:170px;border:1px solid color-mix(in srgb,var(--color-text) 20%,transparent)">After</div><div class="ln" style="height:9px"></div><div class="ln" style="height:9px;width:70%"></div></div></div>
+    <div style="border-top:1px solid var(--color-divider);padding-top:18px"><div class="kick">03</div><div style="font-family:var(--font-heading);font-weight:600;font-size:24px;margin:5px 0 12px">결과</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><div class="blueprint" style="position:relative;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent);padding:16px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1">00%</div><div class="kick" style="margin-top:6px">지표</div></div><div class="blueprint" style="position:relative;border:1px solid color-mix(in srgb,var(--color-text) 25%,transparent);padding:16px"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i><div style="font-family:var(--font-heading);font-weight:600;font-size:30px;line-height:1">00</div><div class="kick" style="margin-top:6px">지표</div></div></div></div>
+  </div>
+</div>
+</div>
+<div class="legend spec" style="grid-template-columns:1fr">
+  <div><span class="n">·</span><span><b>390 규칙</b> — 좌우 마진 20, 탑바 56, 내비는 햄버거 시트(언어 토글은 시트 밖에 유지). 탭할 수 있는 요소는 최소 44px 높이.</span></div>
+  <div><span class="n">·</span><span><b>데스크톱 4칸 스펙시트 → 2×2</b>, 상세 5칸 → 2×2 + 기여는 본문으로 내려 접기.</span></div>
+</div>
+</div>
+
+</div>
+<p class="spec" style="margin-top:26px">다음: 실제 이력서 문구(경력·기술·프로젝트 설명)를 붙여주시면 회색 라인을 실제 텍스트로 교체하고, 프로젝트 목록·About 화면도 같은 밀도로 이어 그립니다.</p>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { copied: false };
+  pupils = [React.createRef(), React.createRef()];
+  componentDidMount() {
+    this.onMove = (e) => {
+      for (const ref of this.pupils) {
+        const el = ref.current; if (!el) continue;
+        const socket = el.parentElement; const r = socket.getBoundingClientRect();
+        const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+        const a = Math.atan2(e.clientY - cy, e.clientX - cx);
+        const d = Math.min(Math.hypot(e.clientX - cx, e.clientY - cy) / 14, r.width * 0.24);
+        el.style.transform = `translate(${Math.cos(a) * d}px, ${Math.sin(a) * d}px)`;
+      }
+    };
+    window.addEventListener('mousemove', this.onMove);
+  }
+  componentWillUnmount() { window.removeEventListener('mousemove', this.onMove); }
+  renderVals() {
+    return {
+      pupilL: this.pupils[0], pupilR: this.pupils[1],
+      copyLabel: this.state.copied ? '복사됨 ✓' : 'me@example.com 복사',
+      copyEmail: () => {
+        navigator.clipboard && navigator.clipboard.writeText('me@example.com');
+        this.setState({ copied: true });
+        clearTimeout(this._t); this._t = setTimeout(() => this.setState({ copied: false }), 1600);
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>
