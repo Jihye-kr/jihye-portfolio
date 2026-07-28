@@ -1,0 +1,158 @@
+{
+  "Nav": {
+    "home": "Home",
+    "work": "Work",
+    "info": "Info",
+    "contact": "Contact",
+    "resume": "이력서 PDF ↓",
+    "seoulTime": "Seoul, {time} KST",
+    "themeToLight": "불 켜기",
+    "themeToDark": "불 끄기"
+  },
+  "Home": {
+    "greetingLine1": "안녕하세요,",
+    "greetingLine2": "김지혜입니다.",
+    "tags": ["Frontend Developer", "Next.js · React", "TypeScript", "인증 · 실시간", "상용 서비스 운영"],
+    "statement": "최신 기술보다 서비스 환경에 맞는 기술을 먼저 고릅니다. 팀의 비즈니스 목표를 이해하는 데서 시작해, 인증·실시간·배포까지 끝까지 끌고 가는 프론트엔드 개발자입니다.",
+    "selectedWork": "Selected work",
+    "selectedWorkCount": "(04)",
+    "statusBadge": "2026년 2월 졸업 · 신입 프론트엔드 개발자",
+    "subheading": "인증·실시간·배포까지, 끝까지 가는 쪽을 맡아왔습니다.",
+    "body": "타입을 인터페이스 문서처럼 쓰고, 공통 로직은 커스텀 훅으로 모듈화합니다. 데일리 스크럼과 기술 스터디로 팀 전체가 같은 목표를 보게 만드는 쪽을 좋아합니다.",
+    "ctaResume": "이력서 PDF 다운로드 ↓",
+    "ctaInfo": "Info 더 보기 →",
+    "infoTable": {
+      "education": "학력",
+      "educationValue": "광운대학교 전자통신공학과 · 2020.03 – 2026.02",
+      "training": "교육",
+      "trainingValue": "멋쟁이사자처럼 FE+ 5기 · 포스코인재창조원 웹개발 입문",
+      "awards": "수상",
+      "awardsValue": "FE+ 5기 우수 프로젝트 · 스퀘어브릿지 해커톤 혁신상",
+      "commercial": "상용 납품",
+      "commercialValue": "EZ System — (주)이지시스템, 급식 현장 3곳 운영",
+      "location": "위치",
+      "locationValue": "Seoul, KR"
+    },
+    "ctaBand": "— 함께 일해요"
+  },
+  "Work": {
+    "title": "My Work.",
+    "filters": ["전체 04", "팀", "개인", "상용"],
+    "fanDragHint": "← 가로 스크롤 · 드래그 →"
+  },
+  "Project": {
+    "backTo": "← Work /",
+    "sectionProblem": "문제",
+    "sectionWhatIDid": "내가 한 일",
+    "sectionResults": "결과",
+    "sectionAllScreens": "전체 화면",
+    "scrollHint": "← 가로 스크롤 · 드래그 →",
+    "githubLink": "GitHub ↗",
+    "liveLink": "서비스 보기 ↗",
+    "prev": "← 이전",
+    "next": "다음 →"
+  },
+  "About": {
+    "kicker": "Info",
+    "name": "김지혜",
+    "role": "Frontend Developer",
+    "intro": "최신 기술보다 서비스 환경에 맞는 기술을 우선합니다. 함께하는 팀의 비즈니스 목표를 이해하는 것에서 시작하고, 익숙하지 않은 기술도 적극적으로 탐색해 결과를 냅니다.",
+    "contactLabels": {
+      "email": "Email",
+      "tel": "Tel",
+      "github": "GitHub",
+      "resume": "Résumé"
+    },
+    "resumeValue": "PDF 다운로드 ↓",
+    "section01": "일하는 방식",
+    "howIWork": {
+      "overall": {
+        "title": "Overall",
+        "items": [
+          "최신 기술보다 서비스 환경에 맞는 기술을 우선합니다.",
+          "함께하는 팀의 비즈니스 목표를 이해하는 것부터 시작합니다.",
+          "익숙하지 않은 기술도 적극적으로 탐색해 결과를 냅니다."
+        ]
+      },
+      "communication": {
+        "title": "Communication",
+        "items": [
+          "데일리 스크럼으로 팀원 모두가 개발 목표와 현재 상황을 이해하게 합니다.",
+          "기술 스터디로 팀 전체의 참여와 발전이 가능한 협업 문화를 만듭니다."
+        ]
+      },
+      "web": {
+        "title": "Web",
+        "items": [
+          "JavaScript·TypeScript에 능숙하며, 타입을 인터페이스 문서처럼 활용해 협업과 런타임 안정성을 함께 챙깁니다.",
+          "Next.js App Router·미들웨어·서버 컴포넌트로 인증·라우팅을 설계하고, 클린 아키텍처·어댑터 레이어로 관심사를 분리합니다.",
+          "React hooks를 능숙하게 사용해 대부분 함수 컴포넌트로 작성하며, 공통 로직(중복확인·디바운스)을 커스텀 훅으로 모듈화합니다."
+        ]
+      },
+      "devops": {
+        "title": "DevOps / Infra",
+        "items": [
+          "원격 서버에 PM2·Nginx로 배포하고 GitHub Actions로 CI를 구성할 수 있습니다.",
+          "Neon(Serverless PostgreSQL)·Prisma로 서버리스 DB 커넥션을 구성했습니다.",
+          "Vercel 서버리스 배포 환경의 제약(타임존·Edge Runtime)을 구조적으로 해결한 경험이 있습니다."
+        ]
+      }
+    },
+    "section02": "이력",
+    "timeline": [
+      {
+        "date": "2026.06 – 2026.08",
+        "title": "신한 스퀘어브릿지 청년 해커톤 3기 — 이음",
+        "subtitle": "혁신상 (9팀 중 3위) · 프론트엔드 전담"
+      },
+      {
+        "date": "2026.06",
+        "title": "EZ System 상용 납품 — (주)이지시스템",
+        "subtitle": "기획·개발·배포 단독, 급식 현장 3곳 운영"
+      },
+      {
+        "date": "2025.06 – 2025.08",
+        "title": "멋쟁이사자처럼 FE+ 5기 수료",
+        "subtitle": "우수 프로젝트 — 전세보감 (2025.08)"
+      },
+      {
+        "date": "2023.12 – 2024.06",
+        "title": "포스코인재창조원 웹개발 입문 과정 수료",
+        "subtitle": ""
+      },
+      {
+        "date": "2020.03 – 2026.02",
+        "title": "광운대학교 전자통신공학과 졸업",
+        "subtitle": "영어 OPIc IM2"
+      }
+    ],
+    "section03": "기술"
+  },
+  "Contact": {
+    "kicker": "Contact",
+    "headingLine1": "같이 만들 게 있다면",
+    "headingLine2": "편하게 연락 주세요.",
+    "copyLabel": "jihyeg29@gmail.com 복사",
+    "copiedLabel": "복사됨 ✓",
+    "contactLabels": {
+      "email": "Email",
+      "tel": "Tel",
+      "github": "GitHub",
+      "resume": "Résumé"
+    },
+    "resumeValue": "PDF 다운로드 ↓",
+    "form": {
+      "name": "이름",
+      "namePlaceholder": "성함",
+      "email": "이메일",
+      "emailPlaceholder": "회신받을 주소",
+      "message": "메시지",
+      "messagePlaceholder": "어떤 이야기든 좋습니다",
+      "submit": "보내기"
+    },
+    "ctaBand": "— 함께 일해요"
+  },
+  "Footer": {
+    "rights": "© 2026 KIM JIHYE"
+  }
+}
