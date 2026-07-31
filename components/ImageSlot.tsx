@@ -13,29 +13,34 @@ export function ImageSlot({
   alt,
   label,
   className = "",
+  fit = "cover",
 }: {
   src: string;
   alt: string;
   label?: string;
   className?: string;
+  fit?: "cover" | "contain";
 }) {
   const [failed, setFailed] = useState(false);
+  const empty = failed || !src;
 
   return (
     <div
-      className={`relative overflow-hidden border border-divider bg-[repeating-linear-gradient(45deg,var(--color-divider)_0_1px,transparent_1px_11px)] ${className}`}
+      className={`relative overflow-hidden ${
+        empty ? "bg-[repeating-linear-gradient(45deg,var(--color-divider)_0_1px,transparent_1px_11px)]" : ""
+      } ${className}`}
     >
-      {!failed && (
+      {!empty && (
         <Image
           src={`/${src}`}
           alt={alt}
           fill
           sizes="100vw"
-          className="object-cover"
+          className={fit === "contain" ? "object-contain" : "object-cover"}
           onError={() => setFailed(true)}
         />
       )}
-      {failed && (
+      {empty && (
         <div className="flex h-full w-full items-center justify-center p-4 text-center font-mono text-[12px] leading-snug text-accent-600">
           {label ?? alt}
         </div>

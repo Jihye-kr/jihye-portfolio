@@ -20,7 +20,7 @@ const barlowCondensed = Barlow_Condensed({
 });
 
 export const metadata: Metadata = {
-  title: "김지혜 | Frontend Developer",
+  title: { template: "김지혜 | %s", default: "김지혜 | Frontend Developer" },
   description: "Kim Jihye — Frontend Developer portfolio",
 };
 

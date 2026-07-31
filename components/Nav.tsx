@@ -1,5 +1,6 @@
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { contact } from "@/content/contact";
 import { Button } from "./Button";
 import { LocaleToggle } from "./LocaleToggle";
 import { SeoulClock } from "./SeoulClock";
@@ -28,30 +29,34 @@ export function Nav({
   showResume?: boolean;
 }) {
   const t = useTranslations("Nav");
+  const locale = useLocale() as "ko" | "en";
 
   return (
-    <nav className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-divider px-5 py-3 sm:px-8 md:h-[72px] md:gap-8 md:px-20 md:py-0">
+    <nav className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-divider px-5 py-3 sm:px-8 md:h-[72px] md:gap-8 md:px-64 md:py-0">
       <Link href="/" className="font-heading text-[21px]">
         ./
       </Link>
-      <div className="mr-auto flex gap-[5px] text-[14.5px]">
-        {ITEMS.map((item, i) => (
+      <div className="mr-auto flex gap-5 text-[17px] font-medium">
+        {ITEMS.map((item) => (
           <span key={item.key} className={active === item.key ? "" : "text-accent-600"}>
             <Link href={item.href}>{t(item.key)}</Link>
-            {i < ITEMS.length - 1 ? "," : ""}
           </span>
         ))}
       </div>
       <div className="flex items-center gap-3">
+        {showThemeToggle && <ThemeToggle />}
         {showClock && (
           <span className="hidden sm:inline-flex">
             <SeoulClock />
           </span>
         )}
         {showLocaleToggle && <LocaleToggle />}
-        {showThemeToggle && <ThemeToggle />}
         {showResume && (
-          <Button href="/resume.pdf" download className="px-3 py-2 text-[13px] sm:px-5 sm:py-2.5 sm:text-[14.5px]">
+          <Button
+            href="/resume.pdf"
+            download={contact.resumeFilename[locale]}
+            className="px-3 py-2 text-[13px] sm:px-5 sm:py-2.5 sm:text-[14.5px]"
+          >
             {t("resume")}
           </Button>
         )}

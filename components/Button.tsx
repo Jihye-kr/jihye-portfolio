@@ -10,7 +10,7 @@ type CommonProps = {
 type ButtonAsLink = CommonProps & {
   href: string;
   external?: boolean;
-  download?: boolean;
+  download?: boolean | string;
   onClick?: never;
 };
 type ButtonAsButton = CommonProps & {

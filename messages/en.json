@@ -13,7 +13,11 @@
     "greetingLine1": "Hello,",
     "greetingLine2": "I'm Kim Jihye.",
     "tags": ["Frontend Developer", "Next.js · React", "TypeScript", "Auth · Realtime", "Production Service"],
-    "statement": "I choose technology that fits the service, not whatever's newest. I start by understanding the team's business goals, and see things through end to end — authentication, realtime, deployment.",
+    "statement": [
+      "A developer who starts from the user's voice and builds stable services through thorough technical verification.",
+      "I hear user voices directly through interviews and surveys to define requirements clearly, then plan and build.",
+      "I don't hesitate to adopt new technology — thorough upfront research and reproducible testing let me apply it safely, optimized for the production environment."
+    ],
     "selectedWork": "Selected work",
     "selectedWorkCount": "(04)",
     "statusBadge": "Graduating Feb 2026 · Entry-level frontend developer",
@@ -42,9 +46,13 @@
   },
   "Project": {
     "backTo": "← Work /",
-    "sectionProblem": "Problem",
+    "sectionProblem": "Overview",
     "sectionWhatIDid": "What I Did",
+    "sectionKeyFeatures": "Key Features",
     "sectionResults": "Results",
+    "sectionTechStack": "Tech Stack",
+    "sectionTroubleshooting": "Troubleshooting",
+    "sectionDeployment": "Deployment",
     "sectionAllScreens": "All Screens",
     "scrollHint": "← Scroll horizontally · drag →",
     "githubLink": "GitHub ↗",
@@ -56,7 +64,13 @@
     "kicker": "Info",
     "name": "Kim Jihye",
     "role": "Frontend Developer",
-    "intro": "I prioritize technology that fits the service over whatever's newest. I start by understanding the team's business goals, and actively explore unfamiliar tech to get results.",
+    "intro": "A developer who starts from the user's voice and builds stable services through thorough technical verification\n\nI hear user voices directly through interviews and surveys to define requirements clearly, then plan and build. I don't hesitate to adopt new technology — thorough upfront research and reproducible testing let me apply it safely, optimized for the production environment.",
+    "coreStackLabel": "Core Stack",
+    "coreStack": [
+      { "name": "Next.js 16", "desc": "Designs routing, auth, and server logic within a single framework" },
+      { "name": "TypeScript", "desc": "Types act as a contract between layers, preventing dependency leaks and data-shape mismatches across domain/infrastructure boundaries" },
+      { "name": "Zustand · TanStack Query", "desc": "Separates the responsibilities of server state and client state" }
+    ],
     "contactLabels": {
       "email": "Email",
       "tel": "Tel",
@@ -101,7 +115,7 @@
     "section02": "History",
     "timeline": [
       {
-        "date": "Jun – Aug 2026",
+        "date": "Jun – Jul 2026",
         "title": "Shinhan Squarebridge Youth Hackathon S3 — Ieum",
         "subtitle": "Innovation Award (3rd of 9 teams) · Frontend (solo)"
       },
@@ -124,6 +138,11 @@
         "date": "Mar 2020 – Feb 2026",
         "title": "B.S. in Electronic & Communication Engineering, Kwangwoon University",
         "subtitle": "English OPIc IM2"
+      },
+      {
+        "date": "Jul 2025",
+        "title": "CityChat — Team Lead · Full-stack",
+        "subtitle": "Realtime chat social platform by city, with auto-translation"
       }
     ],
     "section03": "Skills"
