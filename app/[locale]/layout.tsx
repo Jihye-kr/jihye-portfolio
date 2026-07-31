@@ -22,6 +22,7 @@ const barlowCondensed = Barlow_Condensed({
 export const metadata: Metadata = {
   title: { template: "김지혜 | %s", default: "김지혜 | Frontend Developer" },
   description: "Kim Jihye — Frontend Developer portfolio",
+  icons: { icon: "/favicon-circle.png" },
 };
 
 export function generateStaticParams() {
@@ -52,7 +53,7 @@ export default async function LocaleLayout({
       </head>
       <body className="antialiased">
         <NextIntlClientProvider messages={messages}>
-          <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
+          <ThemeProvider attribute="class" defaultTheme="dark">
             {children}
           </ThemeProvider>
         </NextIntlClientProvider>

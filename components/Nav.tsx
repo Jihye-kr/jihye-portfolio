@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { contact } from "@/content/contact";
@@ -33,8 +34,24 @@ export function Nav({
 
   return (
     <nav className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-divider px-5 py-3 sm:px-8 md:h-[72px] md:gap-8 md:px-64 md:py-0">
-      <Link href="/" className="font-heading text-[21px]">
-        ./
+      <Link href="/" className="font-heading flex items-center gap-1.5 text-[21px]">
+        <Image
+          src="/header-logo-dark.png"
+          alt=""
+          width={763}
+          height={593}
+          className="hidden h-[21px] w-auto dark:block"
+          priority
+        />
+        <Image
+          src="/header-logo-light.png"
+          alt=""
+          width={763}
+          height={593}
+          className="block h-[21px] w-auto dark:hidden"
+          priority
+        />
+        {t("brandName")}
       </Link>
       <div className="mr-auto flex gap-5 text-[17px] font-medium">
         {ITEMS.map((item) => (
