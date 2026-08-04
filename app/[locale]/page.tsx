@@ -78,7 +78,14 @@ export default function HomePage() {
             {t("statusBadge")}
           </div>
           <h3 className="max-w-[520px] font-heading text-[34px] font-semibold">{t("subheading")}</h3>
-          <p className="text-[15.5px] leading-[1.62] text-accent-800">{t("body")}</p>
+          <p className="text-[15.5px] leading-[1.62] text-accent-800">
+            {t.raw("body").map((line: string, i: number) => (
+              <span key={line}>
+                {i > 0 && <br />}
+                {line}
+              </span>
+            ))}
+          </p>
           <div className="mt-1 flex gap-3">
             <Button href="/resume.pdf" download={contact.resumeFilename[locale]} className="text-[16px]">
               {t("ctaResume")}

@@ -23,7 +23,7 @@
     "selectedWorkCount": "(04)",
     "statusBadge": "Graduating Feb 2026 · Entry-level frontend developer",
     "subheading": "I've owned the parts that go all the way through — auth, realtime, deployment.",
-    "body": "I write types like living interface docs, and modularize shared logic into custom hooks. I like using daily scrums and tech study sessions to keep the whole team looking at the same goal.",
+    "body": ["I write types like living interface docs, and modularize shared logic into custom hooks.", "I like using daily scrums and tech study sessions to keep the whole team looking at the same goal."],
     "ctaResume": "Download Resume PDF ↓",
     "ctaInfo": "More on Info →",
     "infoTable": {
