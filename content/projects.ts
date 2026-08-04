@@ -142,7 +142,7 @@ export const projects: Project[] = [
       en: "Ieum connects foreigners and Koreans in Korea on a map — a location-based communication platform.",
     },
     problemIntro: {
-      ko: "외국인 29명 설문과 장기체류자 심층 인터뷰 결과, 이들에게 필요했던 건 정보가 아니라 필요한 순간 옆에서 물어볼 수 있는 사람이었습니다. 이음은 이 문제를 지도 기반 질문·답변과 오프라인 모임으로 해결합니다. (구체적인 기능은 아래 '주요기능' 참고)",
+      ko: "외국인 29명 설문과 장기체류자 심층 인터뷰 결과, 이들에게 필요했던 건 정보가 아니라 필요한 순간 옆에서 물어볼 수 있는 사람이었습니다. 이음은 이 문제를 지도 기반 질문·답변과 오프라인 모임으로 해결합니다. (구체적인 기능은 아래 '주요 기능' 참고)",
       en: "A survey of 29 foreign residents and in-depth interviews with long-term residents showed that what they needed wasn't information — it was someone nearby to ask at the moment they needed it. Ieum solves this with map-based Q&A and offline meetups. (See \"Key Features\" below for specifics.)",
     },
     overviewMeta: {
