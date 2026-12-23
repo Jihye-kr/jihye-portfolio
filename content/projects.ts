@@ -16,7 +16,6 @@ export type Project = {
   summary: string;
   site: string;
   github: string;
-  stage: string; // 화면 사진 뒤 바탕색
   screens: Screen[];
   problem: string;
   process: string[]; // **굵게** 표시를 쓸 수 있다
@@ -29,7 +28,6 @@ export const PROJECTS: Project[] = [
     summary: "지하철 도착 시간을 계산해 언제 출발해야 할지 알려 주는 웹앱",
     site: "https://lego-jihye.vercel.app",
     github: "https://github.com/Jihye-kr/lego",
-    stage: "bg-lego",
     screens: [
       { image: legoPlatform, alt: "강남역 승강장에 2호선 열차가 서 있는 3D 화면", title: "실시간 승강장 확인하기", caption: "실시간 도착 정보에 맞춰 열차가 3D 승강장으로 들어옵니다." },
       { image: legoWalkTime, alt: "승강장까지 걸리는 시간을 6분으로 고르는 화면", title: "내 걸음에 맞추기", caption: "승강장까지 걸리는 시간을 고르면 그에 맞춰 출발 시간을 계산합니다." },
@@ -50,7 +48,6 @@ export const PROJECTS: Project[] = [
     summary: "처음 푸는 사람도 방법을 배우고 친구와 겨루는 스도쿠 웹앱",
     site: "https://sudoku-vs.vercel.app",
     github: "https://github.com/Jihye-kr/sudoku-vs",
-    stage: "bg-sudoku",
     screens: [
       { image: sudokuLearn, alt: "여섯 단계 중 세 번째를 배울 차례인 배우기 화면", title: "방법부터 배우기", caption: "푸는 방법을 여섯 단계로 나눠 하나씩 알려 줍니다." },
       { image: sudokuSmallBoard, alt: "가로세로 네 칸짜리 스도쿠 판을 푸는 화면", title: "작은 판부터 풀기", caption: "처음에는 81칸 대신 16칸 판으로 가볍게 시작합니다." },

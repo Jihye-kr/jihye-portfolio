@@ -91,7 +91,7 @@ export function ScreenWheel({ name, screens }: { name: string; screens: Screen[]
               className="wheel-slide absolute top-0 left-1/2 -ml-[calc(var(--w)/2)] w-(--w) cursor-pointer"
               style={{ "--p": p, "--a": Math.abs(p), zIndex: 10 - Math.round(Math.abs(p) * 4), pointerEvents: Math.abs(offset) > 1 ? "none" : undefined } as CSSProperties}
             >
-              <Image src={s.image} alt={s.alt} sizes="264px" draggable={false} priority={i === 0} className="block h-auto w-full rounded-2xl ring-1 ring-ink/10" />
+              <Image src={s.image} alt={s.alt} sizes="264px" draggable={false} priority={i === 0} className="block h-auto w-full rounded-2xl border border-line" />
             </button>
           );
         })}
@@ -125,7 +125,7 @@ function Arrow({ side, label, onClick }: { side: "left" | "right"; label: string
       aria-label={label}
       onPointerDown={(e) => e.stopPropagation()}
       onClick={onClick}
-      className={`absolute top-1/2 z-20 -mt-6 grid size-12 cursor-pointer place-items-center rounded-full bg-white text-ink transition-colors hover:bg-ink hover:text-white ${place}`}
+      className={`absolute top-1/2 z-20 -mt-6 grid size-12 cursor-pointer place-items-center rounded-full border border-ink bg-white text-ink transition-colors hover:bg-ink hover:text-white ${place}`}
     >
       <svg aria-hidden viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
         <path d={side === "left" ? "M14.5 5.5 8 12l6.5 6.5" : "M9.5 5.5 16 12l-6.5 6.5"} />

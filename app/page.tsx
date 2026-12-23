@@ -9,11 +9,11 @@ export default function Home() {
     <>
       <main>
         <Intro />
-        <section id="ai" aria-labelledby="ai-title">
+        <section id="ai" className="border-t border-divider" aria-labelledby="ai-title">
           <h2 id="ai-title" className="page pt-12 pb-6 text-title font-extrabold tracking-tight lg:pt-16">AI와 함께 만든 프로젝트</h2>
           {PROJECTS.map((p) => <ProjectRow key={p.slug} project={p} />)}
           <p className="page py-10 text-lead lg:py-14">
-            <strong className="mr-3 font-extrabold text-accent">배운 점</strong>
+            <strong className="mr-3 font-extrabold">배운 점</strong>
             {LEARNED}
           </p>
         </section>
@@ -26,7 +26,7 @@ export default function Home() {
 
 function Intro() {
   return (
-    <section id="about" className="bg-accent text-white">
+    <section id="about">
       <div className="page flex min-h-svh flex-col py-6">
         <nav aria-label="메뉴" className="flex justify-end gap-6 text-base font-semibold">
           <a className="inline-flex min-h-11 items-center hover:underline hover:underline-offset-4" href="#ai">AI 프로젝트</a>
@@ -59,7 +59,7 @@ function ProjectRow({ project: p }: { project: Project }) {
         </div>
         <p className="mt-1 text-lead leading-normal font-semibold">{p.summary}</p>
       </div>
-      <div className={`${p.stage} flex items-center overflow-hidden py-10 lg:col-start-1 lg:row-span-4 lg:row-start-1`}>
+      <div className="flex items-center overflow-hidden py-10 lg:col-start-1 lg:row-span-4 lg:row-start-1">
         <ScreenWheel name={p.name} screens={p.screens} />
       </div>
       <div className="page pt-4 pb-8 lg:col-start-2 lg:row-start-3 lg:mx-0 lg:max-w-[640px] lg:pt-0 lg:pb-0 lg:pl-12">
@@ -71,7 +71,7 @@ function ProjectRow({ project: p }: { project: Project }) {
           <div className="flex gap-4 border-t border-line pt-3">
             <dt className="w-12 shrink-0 font-bold">과정</dt>
             <dd>
-              <ol className="list-decimal space-y-1.5 pl-5 marker:font-semibold marker:text-accent">
+              <ol className="list-decimal space-y-1.5 pl-5 marker:font-semibold">
                 {p.process.map((s) => <li key={s} className="pl-1"><Bold text={s} /></li>)}
               </ol>
             </dd>
@@ -85,13 +85,13 @@ function ProjectRow({ project: p }: { project: Project }) {
 function FinalProject() {
   const c = CITYCHAT;
   return (
-    <section id="next" aria-labelledby="next-title" className="bg-ink text-white">
+    <section id="next" aria-labelledby="next-title" className="border-t border-divider">
       <div className="page flex min-h-[min(100svh,760px)] flex-col justify-center gap-12 py-14">
         <div>
           <p className="text-base font-bold">{c.label}</p>
           <h2 id="next-title" className="text-hero leading-tight font-extrabold tracking-tight">{c.name}</h2>
           <p className="mt-2 text-lead font-semibold">{c.summary}</p>
-          <p className="mt-4 max-w-[44em] text-white/85">{c.plan}</p>
+          <p className="mt-4 max-w-[44em] text-muted">{c.plan}</p>
           <div className="mt-3 flex gap-5">
             <a className="text-link" href={c.site}>사이트 열기</a>
             <a className="text-link" href={c.github}>GitHub</a>
@@ -99,9 +99,9 @@ function FinalProject() {
         </div>
         <ol className="grid gap-x-6 gap-y-7 md:grid-cols-3">
           {c.weeks.map((w) => (
-            <li key={w.title} className="border-t-2 border-white pt-3">
+            <li key={w.title} className="border-t-2 border-ink pt-3">
               <h3 className="text-lg font-bold">{w.title}</h3>
-              <p className="mt-1 text-base text-white/85">{w.body}</p>
+              <p className="mt-1 text-base text-muted">{w.body}</p>
             </li>
           ))}
         </ol>

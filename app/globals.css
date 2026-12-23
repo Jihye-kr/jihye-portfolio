@@ -2,12 +2,10 @@
 
 /* 색, 글자 크기, 여백은 여기에서만 정한다 */
 @theme {
-  --color-ink: #17202e;
-  --color-muted: #4d5869;
-  --color-line: #d5dae2;
-  --color-accent: #1f45d1;
-  --color-lego: #d5eadb; /* LeGo 화면 뒤 바탕: 2호선 초록 */
-  --color-sudoku: #efcfe6; /* sudoku vs 화면 뒤 바탕: 앱의 자주색 */
+  --color-ink: #222222;
+  --color-muted: #333333;
+  --color-line: #cfcfcf;
+  --color-divider: #9a9a9a;
 
   --font-sans: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 
@@ -70,7 +68,7 @@ body {
 }
 
 dialog::backdrop {
-  background: rgb(23 32 46 / 0.85);
+  background: rgb(34 34 34 / 0.85);
 }
 
 @media (prefers-reduced-motion: reduce) {
