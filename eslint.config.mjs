@@ -12,8 +12,6 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
-    // Design reference bundle, not app source (see design/README.md).
-    "design/**",
   ]),
 ]);
 
