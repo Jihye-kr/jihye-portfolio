@@ -47,7 +47,7 @@ pnpm dev        # http://localhost:3000
 ## 폴더
 
 ```
-app/          첫 페이지와 프로젝트 자세히 보기 페이지
+app/          첫 페이지와 공통 설정
 components/   화면을 옆으로 넘기는 ScreenWheel 등
 content/      사이트에 나오는 모든 글
 public/       화면 사진

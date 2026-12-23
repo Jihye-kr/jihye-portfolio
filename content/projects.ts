@@ -20,15 +20,6 @@ export type Project = {
   screens: Screen[];
   problem: string;
   process: string[]; // **굵게** 표시를 쓸 수 있다
-  detail: {
-    role: string;
-    decisions: string[];
-    ai: string[];
-    me: string[];
-    results: { value: string; label: string }[];
-    learned: string;
-    tools: string;
-  };
 };
 
 export const PROJECTS: Project[] = [
@@ -52,21 +43,6 @@ export const PROJECTS: Project[] = [
       "화면은 **시안을 비교해** 고른 것만 구현했습니다.",
       "**3D 열차**는 모델 파일 없이 도형을 코드로 조립했습니다.",
     ],
-    detail: {
-      role: "프론트엔드 개발, 디자인, 기획",
-      decisions: [
-        "도착 시간 대신 나갈 시간을 가장 크게 보여 주기로 했습니다. 사용자가 직접 빼고 더할 필요가 없습니다.",
-        "출발까지 남은 시간에 따라 안내를 다섯 단계로 나눴습니다. 여유, 짐 싸기, 지금 출발, 뛰면 가능, 놓침입니다.",
-      ],
-      ai: ["화면 시안 여러 개 그리기", "코드와 테스트 작성"],
-      me: ["AI가 지킬 규칙과 기능 정하기", "시안을 비교해 하나 고르기"],
-      results: [
-        { value: "“1분 10초 후 출발하세요”", label: "“3분 후 도착” 대신 보여 주는 안내" },
-        { value: "86개", label: "통과한 자동 테스트 (2026년 12월 23일 실행)" },
-      ],
-      learned: "색과 코드 규칙을 먼저 적어 두면, AI와 여러 번 나눠 만들어도 화면이 한결같다는 것을 배웠습니다.",
-      tools: "Next.js, React, TypeScript, Tailwind CSS, three.js, TanStack Query, Zustand, Vitest, Claude Code",
-    },
   },
   {
     slug: "sudoku-vs",
@@ -89,21 +65,6 @@ export const PROJECTS: Project[] = [
       "**플레이 테스트로 난이도를 조절**해 81칸을 16칸으로 줄였습니다.",
       "**기기와 브라우저별 QA**로 스도쿠 판이 어긋나는 문제를 고쳤습니다.",
     ],
-    detail: {
-      role: "프론트엔드 개발, 디자인, 기획",
-      decisions: [
-        "16칸, 36칸, 81칸 순서로 판을 넓혀 가기로 했습니다. 처음 온 사람이 바로 시작할 수 있게 하려는 것입니다.",
-        "대결 중에 상대의 연결이 끊기면 남은 사람이 승리로 끝낼 수 있게 했습니다. 혼자 끝없이 기다리지 않게 하려는 것입니다.",
-      ],
-      ai: ["설계 문서 초안 쓰기", "코드와 테스트 작성", "대결 방식의 여러 안을 표로 비교"],
-      me: ["게임 규칙과 난이도 순서 정하기", "비교한 안 가운데 하나 고르기", "직접 풀어 보고 불편한 곳 찾기"],
-      results: [
-        { value: "81칸 → 16칸", label: "처음 보는 판의 칸 수 (약 80% 감소)" },
-        { value: "132개", label: "통과한 자동 테스트 (2026년 12월 23일 실행)" },
-      ],
-      learned: "채울 칸이 3개뿐이어도 81칸이 한꺼번에 보이면 시작하기 부담스럽다는 것을 직접 써 보고 알았습니다.",
-      tools: "Next.js, React, TypeScript, Tailwind CSS, Supabase, Vitest, Claude Code",
-    },
   },
 ];
 

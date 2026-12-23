@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Bold } from "@/components/Bold";
 import { Footer } from "@/components/Footer";
 import { ScreenWheel } from "@/components/ScreenWheel";
@@ -20,7 +19,7 @@ export default function Home() {
         </section>
         <FinalProject />
       </main>
-      <Footer top={{ href: "#about", label: "맨 위로" }} />
+      <Footer />
     </>
   );
 }
@@ -78,7 +77,6 @@ function ProjectRow({ project: p }: { project: Project }) {
             </dd>
           </div>
         </dl>
-        <Link className="text-link mt-4 text-accent" href={`/projects/${p.slug}`} aria-label={`${p.name} 자세히 보기`}>자세히 보기</Link>
       </div>
     </article>
   );
